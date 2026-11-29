@@ -1,0 +1,1100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Strategi Bangsa Indonesia Menghadapi Pendudukan Jepang</title>
+<meta name="description" content="Media pembelajaran interaktif Sejarah kelas XI: strategi kooperatif, gerakan bawah tanah, dan perlawanan rakyat terhadap pendudukan Jepang 1942–1945.">
+<meta name="theme-color" content="#1a0f16">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Plus+Jakarta+Sans:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<script>document.documentElement.className+=' js'</script>
+<style>
+/* VOICE: poster perjuangan yang hidup, mengajak siswa bermain dan menemukan
+   IDEA: satu tujuan, dua jalan — siswa memilih jalan, mengumpulkan lencana di sepanjang perjalanan menuju Merdeka
+   PICTURE: lanskap fajar bergerak (parallax): matahari pendudukan terbenam, jalan bercabang ke gedung dan rumpun bambu, bertemu di bukit Merah Putih
+   COLOUR and TYPE: merah perjuangan, biru diplomasi, zaitun bawah tanah, emas lencana di atas kertas hangat; Anton + Plus Jakarta Sans
+   LAYOUT: pita warna bertepi sobekan kertas, kartu bolak-balik, permainan, peta bertur, HUD misi melayang */
+:root{--bg:#f5efe4;--paper:#fffdf8;--ink:#1d1a16;--mute:#5d564b;--line:#e4d9c6;--redt:#b8111d;--bluet:#1d4e89;--olivet:#4b5a22;
+--red:#b8111d;--blue:#1d4e89;--olive:#4b5a22;--gold:#e0a526;--teal:#0e7472;--brown:#8a3b12;
+--sea:#d3e7ee;--land:#f7f1e3;--landline:#b6a98f;--nb:#e4ded1;--chip:#efe7d8;--sh:0 14px 34px rgba(60,35,10,.14)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#13110e;--paper:#1e1b17;--ink:#f0eadf;--mute:#b5ac9e;--line:#38322a;--redt:#ff7b7b;--bluet:#93bdf2;--olivet:#b9cd7c;--sea:#132129;--land:#2b2721;--landline:#5b5245;--nb:#201d19;--chip:#2a2620;--sh:0 14px 34px rgba(0,0,0,.45)}}
+:root[data-theme=dark]{--bg:#13110e;--paper:#1e1b17;--ink:#f0eadf;--mute:#b5ac9e;--line:#38322a;--redt:#ff7b7b;--bluet:#93bdf2;--olivet:#b9cd7c;--sea:#132129;--land:#2b2721;--landline:#5b5245;--nb:#201d19;--chip:#2a2620;--sh:0 14px 34px rgba(0,0,0,.45)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden}
+body::before{content:"";position:fixed;top:0;left:0;right:0;bottom:0;pointer-events:none;z-index:90;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+img{max-width:100%;display:block}
+h1,h2,h3{line-height:1.08;margin:0 0 .4em;text-wrap:balance}
+h1,h2{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight:400;letter-spacing:.01em}
+h2{font-size:clamp(34px,5.4vw,56px)}h3{font-size:20px;font-weight:800}
+p{margin:0 0 1em;max-width:70ch}
+a{color:inherit}
+button{font:inherit;cursor:pointer;color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.band{padding:clamp(44px,6vw,84px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{font-size:17px;color:var(--mute)}
+.kick{font-weight:800;font-size:14px;margin-bottom:10px;display:inline-flex;gap:10px;align-items:center}
+.kick::before{content:"";width:26px;height:4px;background:currentColor;border-radius:2px}
+.lbl{font-size:13px;font-weight:700;color:var(--mute);margin:0 0 2px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 20px;border-radius:14px;font-weight:800;text-decoration:none;border:2px solid var(--ink);background:transparent;color:var(--ink);transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:var(--sh)}
+.btn.red{background:var(--red);border-color:var(--red);color:#fff}
+.btn.gold{background:var(--gold);border-color:var(--gold);color:#1d1a16}
+.btn.sm{min-height:40px;padding:0 14px;font-size:14px;border-radius:12px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:var(--sh)}
+.pad{padding:clamp(18px,2.6vw,30px)}
+.chip{min-height:44px;padding:0 18px;border-radius:999px;border:2px solid var(--line);background:var(--paper);color:var(--ink);font-weight:700;transition:all .2s}
+.chip.on,.chip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.badge{display:inline-block;font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px;color:#fff;white-space:nowrap}
+.badge.o{background:transparent;color:var(--ink);border:1px solid var(--line)}
+/* progress + nav */
+#bar{position:fixed;top:0;left:0;height:4px;background:linear-gradient(90deg,var(--red),var(--gold));width:0;z-index:70}
+nav.top{position:sticky;top:0;z-index:60;background:rgba(245,239,228,.9);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) nav.top{background:rgba(19,17,14,.9)}}
+:root[data-theme=dark] nav.top{background:rgba(19,17,14,.9)}
+nav.top .wrap{display:flex;align-items:center;gap:12px;padding:8px max(5vw,16px)}
+.brand{font-family:Anton,sans-serif;font-size:20px;text-decoration:none;white-space:nowrap;display:flex;gap:8px;align-items:center}
+.brand i{width:24px;height:16px;background:linear-gradient(#d1121f 50%,#fff 50%);border:1px solid var(--line);border-radius:2px;flex:none}
+.links{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;flex:1;-webkit-overflow-scrolling:touch}
+.links::-webkit-scrollbar{display:none}
+.links a{flex:none;text-decoration:none;font-size:14px;font-weight:700;padding:10px 12px;border-radius:999px;color:var(--mute);transition:all .2s}
+.links a.on,.links a:hover{background:var(--ink);color:var(--bg)}
+/* hero */
+.hero{position:relative;color:#fff3e3;background:linear-gradient(180deg,#120b14 0%,#2c1020 30%,#6e1f28 58%,#c9512f 82%,#f39a46 100%);overflow:hidden;padding:0}
+.stars{position:absolute;top:0;left:0;right:0;height:60%;background-image:radial-gradient(1.5px 1.5px at 12% 18%,#fff8 50%,transparent 51%),radial-gradient(1px 1px at 28% 32%,#fff9 50%,transparent 51%),radial-gradient(1.5px 1.5px at 44% 12%,#fff7 50%,transparent 51%),radial-gradient(1px 1px at 63% 26%,#fff9 50%,transparent 51%),radial-gradient(2px 2px at 78% 10%,#fff6 50%,transparent 51%),radial-gradient(1px 1px at 88% 34%,#fff8 50%,transparent 51%),radial-gradient(1px 1px at 6% 40%,#fff7 50%,transparent 51%),radial-gradient(1.5px 1.5px at 54% 40%,#fff5 50%,transparent 51%);animation:twinkle 4s ease-in-out infinite alternate}
+@keyframes twinkle{to{opacity:.45}}
+.htext{position:relative;z-index:3;max-width:1240px;margin:0 auto;padding:clamp(34px,6vw,80px) max(5vw,16px) 0;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;align-items:end}
+.tag{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);color:#fff;font-weight:700;font-size:13px;padding:6px 14px;border-radius:999px;margin-bottom:16px}
+.hero h1{font-size:clamp(42px,7vw,88px);line-height:.98;margin-bottom:14px;text-shadow:0 4px 30px rgba(0,0,0,.35)}
+.hero h1 span{color:#ffd27a}
+.typer{font-size:clamp(18px,2.2vw,22px);font-weight:700;min-height:1.6em}
+.typer b{color:#ffd27a;border-right:3px solid #ffd27a;padding-right:4px}
+.hero p.l{color:#f7dcc8;font-size:17px;margin:10px 0 0}
+.paths{display:grid;gap:12px}
+.path{display:flex;gap:14px;align-items:center;text-align:left;padding:16px 18px;border-radius:18px;border:2px solid rgba(255,255,255,.25);background:rgba(20,10,16,.45);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);color:#fff;text-decoration:none;transition:all .25s}
+.path:hover,.path:focus-visible{transform:translateX(6px);border-color:#fff}
+.path .dot{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;flex:none}
+.path b{display:block;font-size:18px}.path small{color:#f3d6c4;font-size:14px;line-height:1.35;display:block}
+.path.k .dot{background:var(--blue)}.path.n .dot{background:var(--red)}
+.scene{position:relative;z-index:2;display:block;width:100%;height:clamp(260px,40vw,520px);margin-top:-10px}
+.lay{transition:transform .25s ease-out}
+.road-base{stroke:#e8d4ae}
+.rd{stroke-dasharray:1400;stroke-dashoffset:1400;animation:draw 3s .4s ease-out forwards}
+.rd.n{animation-delay:1s}
+@keyframes draw{to{stroke-dashoffset:0}}
+.scene.pick-k #roadN,.scene.pick-n #roadK{opacity:.25}
+.scene.pick-k #roadK path,.scene.pick-n #roadN path{filter:drop-shadow(0 0 8px #fff)}
+#roadK,#roadN{transition:opacity .3s}
+.flag{transform-box:fill-box;transform-origin:0 50%;animation:wave 2.2s ease-in-out infinite}
+@keyframes wave{50%{transform:skewY(-7deg) scaleX(.93)}}
+.sun{animation:sink 7s ease-in-out infinite alternate}
+@keyframes sink{to{transform:translateY(14px)}}
+.ember{position:absolute;bottom:-10px;width:5px;height:5px;border-radius:50%;background:#ffcf70;box-shadow:0 0 8px #ffb347;z-index:2;opacity:0;animation:rise linear infinite}
+@keyframes rise{0%{transform:translateY(0);opacity:0}15%{opacity:.9}100%{transform:translate(30px,-70vh);opacity:0}}
+.ticker{background:var(--red);color:#fff;overflow:hidden;white-space:nowrap;border-top:3px solid #ffd27a;position:relative;z-index:3}
+.ticker div{display:inline-flex;gap:34px;padding:12px 0;animation:tick 38s linear infinite;font-weight:800;font-size:15px}
+.ticker span::after{content:"✦";margin-left:34px;color:#ffd27a}
+.ticker:hover div{animation-play-state:paused}
+@keyframes tick{to{transform:translateX(-50%)}}
+/* torn edges */
+.head{position:relative;color:#fff;padding-bottom:calc(clamp(44px,6vw,84px) + 30px);overflow:hidden}
+.head::before{content:"";position:absolute;top:0;left:0;right:0;bottom:0;opacity:.13;background-image:radial-gradient(#fff 1.2px,transparent 1.4px);background-size:16px 16px;-webkit-mask-image:linear-gradient(100deg,transparent 35%,#000);mask-image:linear-gradient(100deg,transparent 35%,#000)}
+.head::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:34px;background:var(--next,var(--bg));clip-path:polygon(0 40%,4% 70%,8% 35%,13% 62%,18% 30%,23% 66%,28% 42%,33% 72%,38% 38%,43% 60%,48% 28%,53% 64%,58% 40%,63% 70%,68% 34%,73% 58%,78% 30%,83% 66%,88% 40%,93% 70%,97% 36%,100% 56%,100% 100%,0 100%)}
+.head .wrap{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:26px;align-items:end}
+.head p{color:rgba(255,255,255,.88)}
+.head .note{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);border-radius:18px;padding:16px 18px;font-size:15px}
+.head .big{position:absolute;right:-2%;top:6%;width:min(36vw,380px);opacity:.1;z-index:0}
+.hk{background:var(--blue)}.hb{background:#20271a}.hr{background:var(--red)}.hm{background:#1f3b46}.hg{background:#5b3d0f}.ht{background:#2a221b}.hq{background:#3a1d2b}
+.solo .wrap{display:block}
+/* intro */
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:26px 0}
+.stat{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:var(--sh)}
+.stat b{font-family:Anton,sans-serif;font-weight:400;font-size:clamp(36px,5vw,52px);line-height:1;display:block;color:var(--redt)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.way{border-radius:24px;padding:28px;color:#fff;position:relative;overflow:hidden;text-decoration:none;display:block;box-shadow:var(--sh);transition:transform .3s}
+.way:hover{transform:translateY(-4px) rotate(-.4deg)}
+.way.k{background:var(--blue)}.way.n{background:var(--red)}
+.way h3{font-family:Anton,sans-serif;font-weight:400;font-size:36px;margin-bottom:6px}
+.way p{color:rgba(255,255,255,.88);margin:0}
+.way ul{margin:12px 0 0;padding-left:18px}
+.way .go{display:inline-block;margin-top:14px;font-weight:800;border-bottom:2px solid}
+.way svg.ic{position:absolute;right:-10px;bottom:-14px;width:150px;height:150px;opacity:.16}
+.mission-intro{margin-top:18px;display:flex;gap:16px;align-items:center;background:var(--paper);border:2px dashed var(--gold);border-radius:20px;padding:16px 20px}
+.mission-intro .medal{width:54px;height:54px;flex:none}
+/* golongan doors */
+.doors{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.door{position:relative;border:0;padding:0;border-radius:22px;overflow:hidden;text-align:left;background:#111;color:#fff;min-height:240px;box-shadow:var(--sh);transition:transform .3s,box-shadow .3s;outline-offset:4px}
+.door img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.05);transition:transform .6s,filter .6s}
+.door::after{content:"";position:absolute;top:0;left:0;right:0;bottom:0;background:linear-gradient(180deg,rgba(29,78,137,.15),rgba(10,20,40,.88))}
+.door span{position:absolute;left:18px;right:18px;bottom:16px;z-index:1}
+.door b{display:block;font-family:Anton,sans-serif;font-weight:400;font-size:28px;line-height:1.05}
+.door small{font-weight:600;color:#cfe0f6}
+.door .chk{position:absolute;top:12px;right:12px;left:auto;bottom:auto;z-index:1;background:var(--gold);color:#1d1a16;border-radius:999px;font-size:12px;font-weight:800;padding:3px 10px;opacity:0;transition:opacity .3s}
+.door.seen .chk{opacity:1}
+.door:hover img,.door.on img{transform:scale(1.07);filter:grayscale(0) sepia(.25)}
+.door.on{box-shadow:0 0 0 4px var(--gold),var(--sh);transform:translateY(-4px)}
+.gdetail{margin-top:16px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr)}
+.gdetail figure{margin:0;background:#111;display:grid}
+.gdetail figure img{width:100%;height:100%;object-fit:cover;min-height:240px}
+.gdetail .duo{display:grid;grid-template-columns:1fr 1fr;gap:2px}
+figcaption{font-size:13px;color:var(--mute);padding:8px 14px;background:var(--paper)}
+.pills{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 0;padding:0;list-style:none}
+.pills li{background:rgba(29,78,137,.12);color:var(--bluet);font-weight:700;font-size:14px;padding:4px 10px;border-radius:8px}
+.anim-in{animation:pop .45s ease}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.98)}}
+/* reasons */
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.mini{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:var(--sh);transition:transform .25s}
+.mini:hover{transform:translateY(-3px)}
+.mini svg{width:42px;height:42px;margin-bottom:10px;display:block}
+.mini b{display:block;margin-bottom:4px}
+.mini p{margin:0}
+/* flip cards */
+.flips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.flipc{perspective:1200px;-webkit-perspective:1200px;border:0;padding:0;background:none;text-align:left;cursor:pointer}
+.flipc .in{display:grid;transition:transform .7s cubic-bezier(.3,1.4,.5,1);transform-style:preserve-3d;-webkit-transform-style:preserve-3d;min-height:220px}
+.flipc.on .in{transform:rotateY(180deg)}
+.face{grid-area:1/1;border-radius:20px;padding:22px;backface-visibility:hidden;-webkit-backface-visibility:hidden;display:flex;flex-direction:column;gap:8px;box-shadow:var(--sh)}
+.face.f{background:var(--paper);border:2px solid rgba(184,17,29,.35)}
+.face.b{background:var(--blue);color:#fff;transform:rotateY(180deg)}
+.face .lbl{color:inherit;opacity:.75}
+.face b{font-size:19px;line-height:1.3}
+.face .hint{margin-top:auto;font-size:13px;font-weight:800;opacity:.75;display:flex;gap:6px;align-items:center}
+.face.f .stamp{align-self:flex-start;border:2px solid var(--redt);color:var(--redt);font-weight:800;font-size:12px;padding:2px 8px;border-radius:6px;transform:rotate(-4deg)}
+/* simulation */
+.sim{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr)}
+.sim .scene2{background:var(--blue);color:#fff;padding:clamp(20px,3vw,32px);position:relative;overflow:hidden}
+.sim .scene2.r{background:var(--red)}
+.sim .scene2 p{color:rgba(255,255,255,.9)}
+.sim .scene2 svg{position:absolute;right:-20px;bottom:-20px;width:170px;opacity:.15}
+.opts{display:grid;gap:10px;margin:14px 0}
+.opt{text-align:left;min-height:54px;padding:12px 16px;border-radius:14px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font-weight:700;display:flex;gap:12px;align-items:center;transition:all .2s}
+.opt b{flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--chip);font-size:14px}
+.opt:hover:not(:disabled){border-color:var(--ink);transform:translateX(4px)}
+.opt.ok{border-color:#2f8a3e;background:rgba(47,138,62,.12)}
+.opt.no{border-color:var(--redt);background:rgba(184,17,29,.1)}
+.opt.pick{border-color:var(--gold);background:rgba(224,165,38,.14)}
+.opt:disabled{cursor:default}
+.reveal-box{border-radius:16px;padding:16px 18px;background:var(--bg);border-left:6px solid var(--gold);display:none}
+.reveal-box.show{display:block;animation:pop .45s ease}
+/* dark area: bawah tanah */
+.dark{background:#171a10;color:#ece7da}
+.dark .lead{color:#c2bcab}
+.dark .mini{background:#22271a;border-color:#343b27;color:#ece7da;box-shadow:none}
+.dark .mini svg{color:#b9cd7c}
+.people{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;margin-top:18px}
+.pcard{perspective:1200px;-webkit-perspective:1200px;border:0;padding:0;background:none;text-align:left;color:#ece7da}
+.pcard .in{display:grid;transition:transform .7s cubic-bezier(.3,1.3,.5,1);transform-style:preserve-3d;-webkit-transform-style:preserve-3d}
+.pcard.on .in{transform:rotateY(180deg)}.pcard.on .f,.pcard:not(.on) .b{pointer-events:none}
+.pcard .face{padding:0;overflow:hidden;background:#22271a;border:1px solid #3b4430;box-shadow:none;min-height:300px}
+.pcard .f img{width:100%;height:100%;object-fit:cover;object-position:center 20%;position:absolute;top:0;left:0;filter:grayscale(.25) contrast(1.05);transition:transform .5s}
+.pcard .f{position:relative}
+.pcard .f::after{content:"";position:absolute;left:0;right:0;bottom:0;height:60%;background:linear-gradient(transparent,rgba(10,12,6,.95))}
+.pcard .f span{position:absolute;left:12px;right:12px;bottom:12px;z-index:1}
+.pcard .f b{display:block;font-size:16px;line-height:1.2}
+.pcard .f small{color:#b9cd7c;font-size:13px;font-weight:700}
+.pcard:hover .f img{transform:scale(1.06)}
+.pcard .b{background:#3c4628;padding:14px;font-size:14px;line-height:1.45;gap:6px}
+.pcard .b ul{margin:0;padding-left:16px}
+.pcard .b .btn{border-color:#b9cd7c;color:#ece7da;margin-top:auto;min-height:40px;font-size:14px}
+.flipping .ftip{display:inline-flex;gap:6px;align-items:center;font-size:12px;font-weight:800;background:#b9cd7c;color:#1d1a16;border-radius:999px;padding:2px 8px;position:absolute;top:10px;left:10px;z-index:2}
+/* siapa aku */
+.who{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:0;background:#22271a;border:1px solid #3b4430;border-radius:22px;overflow:hidden;margin-top:18px}
+.who .q{padding:clamp(18px,3vw,30px)}
+.who .q h3{color:#b9cd7c}
+.clues{list-style:none;margin:12px 0;padding:0;display:grid;gap:8px}
+.clues li{background:#171a10;border:1px solid #343b27;border-radius:12px;padding:10px 14px;animation:pop .4s ease}
+.clues li b{color:#ffd27a;margin-right:6px}
+.faces{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:clamp(14px,2vw,22px);background:#1a1e12}
+.faces button{border:3px solid transparent;border-radius:14px;overflow:hidden;padding:0;background:#000;position:relative;aspect-ratio:1/1;transition:all .2s}
+.faces button img{width:100%;height:100%;object-fit:cover;object-position:center 22%;filter:grayscale(1)}
+.faces button span{position:absolute;left:0;right:0;bottom:0;background:rgba(0,0,0,.75);color:#fff;font-size:12px;font-weight:700;padding:4px 6px;text-align:center}
+.faces button:hover:not(:disabled){border-color:#b9cd7c;transform:scale(1.03)}
+.faces button.ok{border-color:#59c26b}.faces button.ok img{filter:none}
+.faces button.no{border-color:#ff6b6b}
+.score-line{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;color:#c2bcab;font-size:14px;font-weight:700}
+/* network */
+.net{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:18px;margin-top:18px;align-items:stretch}
+.netfig{background:#22271a;border:1px solid #3b4430;border-radius:22px;position:relative;min-height:340px}
+.netfig svg{position:absolute;top:0;left:0;width:100%;height:100%}
+.node{cursor:pointer}
+.node:hover circle.c,.node.on circle.c{fill:#b9cd7c}.node:hover .in2,.node.on .in2{fill:#1c1915}
+.netpanel{background:#22271a;border:1px solid #3b4430;border-radius:22px;padding:22px}
+.netpanel h3{color:#b9cd7c}
+.cmp{width:100%;border-collapse:collapse;font-size:15px}
+.cmp th,.cmp td{text-align:left;padding:12px;border-bottom:1px solid #343b27;vertical-align:top}
+.quote{font-size:clamp(19px,2.4vw,25px);font-weight:800;line-height:1.4;border-left:6px solid #b9cd7c;padding:6px 0 6px 18px;margin:30px 0 0;max-width:60ch}
+.quote small{display:block;font-size:14px;font-weight:400;color:#c2bcab;margin-top:6px}
+/* perlawanan */
+.counters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:24px}
+.counter{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:var(--sh);border-top:6px solid var(--red)}
+.counter b{font-family:Anton,sans-serif;font-weight:400;font-size:clamp(34px,4.6vw,50px);line-height:1;display:block}
+.counter span{font-size:14px;color:var(--mute);font-weight:600}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.evs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.ev{display:flex;flex-direction:column;transition:transform .3s}
+.ev:hover{transform:translateY(-4px)}
+.ev .ph{position:relative;overflow:hidden}
+.ev .ph img{width:100%;aspect-ratio:16/9;object-fit:cover;filter:grayscale(.6) sepia(.2);transition:transform .6s,filter .6s}
+.ev:hover .ph img{transform:scale(1.05);filter:none}
+.ev .noimg{aspect-ratio:16/9;display:grid;place-items:center;color:#fff;font-family:Anton,sans-serif;font-size:clamp(28px,4vw,46px);text-align:center;padding:16px;line-height:1.05;background-image:repeating-linear-gradient(135deg,rgba(255,255,255,.08) 0 14px,transparent 14px 28px)}
+.ev .ph .badge{position:absolute;left:14px;top:14px}
+.ev .meta{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.ev.hide{display:none}
+.stepper{border-top:1px solid var(--line);margin-top:auto}
+.stepper .play{width:100%;min-height:54px;border:0;background:transparent;font-weight:800;display:flex;justify-content:space-between;align-items:center;padding:0 clamp(18px,2.6vw,30px)}
+.stepper .play i{font-style:normal;background:var(--ink);color:var(--bg);width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:13px}
+.steps-box{display:none;padding:0 clamp(18px,2.6vw,30px) 20px}
+.stepper.open .steps-box{display:block}
+.stepper.open .play i{background:var(--gold);color:#1d1a16}
+.dots{display:flex;gap:6px;margin-bottom:10px}
+.dots i{height:6px;flex:1;border-radius:6px;background:var(--line);transition:background .3s}
+.dots i.on{background:var(--gold)}
+.stepc{background:var(--bg);border-radius:14px;padding:14px 16px;min-height:120px;animation:pop .35s ease}
+.stepc b{display:block;color:var(--redt);margin-bottom:4px}
+.stepnav{display:flex;justify-content:space-between;margin-top:10px;gap:8px}
+.quota{margin:0 clamp(18px,2.6vw,30px) 18px;display:grid;gap:8px}
+.qrow{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;align-items:center;font-size:14px}
+.qbar{height:26px;background:var(--line);border-radius:6px;overflow:hidden}
+.qbar i{display:flex;align-items:center;justify-content:flex-end;height:100%;background:var(--gold);color:#1c1915;font-style:normal;font-weight:800;font-size:13px;padding-right:8px;white-space:nowrap;width:0;transition:width 1.4s cubic-bezier(.2,.8,.2,1)}
+.why2{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+/* peta */
+.mapgrid{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:18px}
+.mapbar{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px;align-items:center}
+.mapbar button{min-height:42px;padding:0 14px;border-radius:999px;border:2px solid var(--line);background:var(--paper);color:var(--ink);font-weight:700;font-size:14px}
+.mapbar button.on{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.mapbar .tour{background:var(--gold);border-color:var(--gold);color:#1d1a16;margin-left:auto}
+.map{position:relative;background:var(--sea);border-radius:22px;border:1px solid var(--line);overflow:hidden;aspect-ratio:960/400;width:100%;box-shadow:var(--sh)}
+.map svg{position:absolute;top:0;left:0;width:100%;height:100%}
+.land{fill:var(--land);stroke:var(--landline);stroke-width:.8;vector-effect:non-scaling-stroke}
+.nbr{fill:var(--nb);stroke:var(--line);stroke-width:.6;vector-effect:non-scaling-stroke}
+.isl{fill:var(--mute);opacity:.75;font-style:italic;font-weight:700;pointer-events:none}
+.mk{cursor:pointer}
+.mk .halo{opacity:.25;animation:pulse 2s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse{0%{transform:scale(.6);opacity:.5}100%{transform:scale(1.8);opacity:0}}
+.mk.dim{opacity:.12;pointer-events:none}
+.mk.on .dot{stroke:var(--ink)}
+.mk.seen .dot{stroke:#ffd27a}
+.mtxt{font-weight:800;fill:var(--ink);paint-order:stroke;stroke:var(--land);stroke-linejoin:round;pointer-events:none}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.legend button{display:inline-flex;gap:8px;align-items:center;min-height:40px;padding:0 14px;border-radius:999px;border:2px solid var(--line);background:var(--paper);color:var(--ink);font-weight:600;font-size:14px}
+.legend button.off{opacity:.4}
+.legend i{width:12px;height:12px;border-radius:50%}
+.mpanel{padding:22px;display:flex;flex-direction:column}
+.mpanel img{border-radius:14px;margin-bottom:12px;aspect-ratio:16/9;object-fit:cover;width:100%}
+.mpanel .btn{margin-top:auto;align-self:flex-start}
+.tourbar{display:none;gap:8px;align-items:center;margin-top:12px;font-weight:700;font-size:14px}
+.tourbar.show{display:flex}
+.tourbar .tp{flex:1;height:6px;border-radius:6px;background:var(--line);overflow:hidden}
+.tourbar .tp i{display:block;height:100%;background:var(--gold);width:0;transition:width .4s}
+/* pilah */
+.game{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr) minmax(0,1fr);gap:16px;align-items:start}
+.bin{border-radius:22px;padding:18px;min-height:340px;color:#fff;transition:transform .2s,box-shadow .2s;position:relative}
+.bin h3{font-family:Anton,sans-serif;font-weight:400;font-size:28px;margin:0}
+.bin small{color:rgba(255,255,255,.85);font-weight:600}
+.bin.k{background:var(--blue)}.bin.n{background:var(--red)}
+.bin.hot{transform:scale(1.03);box-shadow:0 0 0 4px var(--gold)}
+.bin.bad{animation:shake .4s}
+.bin ul{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:6px}
+.bin li{background:rgba(255,255,255,.16);border-radius:10px;padding:8px 10px;font-size:14px;font-weight:600;animation:pop .35s ease}
+.bin li::before{content:"✓ ";color:#ffd27a;font-weight:800}
+.bin button.drop{position:absolute;top:0;left:0;right:0;bottom:0;background:transparent;border:0;border-radius:22px;z-index:0}
+.bin>*:not(.drop){position:relative;z-index:1;pointer-events:none}
+.pool{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-content:flex-start;min-height:200px;padding:16px;border-radius:22px;border:2px dashed var(--line);background:var(--paper)}
+.gcard{touch-action:none;-webkit-user-select:none;user-select:none;cursor:grab;background:var(--bg);border:2px solid var(--line);border-radius:14px;padding:10px 14px;font-weight:700;font-size:14px;line-height:1.35;max-width:260px;text-align:left;box-shadow:0 4px 10px rgba(0,0,0,.08);transition:transform .2s,border-color .2s}
+.gcard:hover{border-color:var(--ink)}
+.gcard.sel{border-color:var(--gold);background:rgba(224,165,38,.16);transform:translateY(-3px)}
+.gcard.drag{position:fixed;z-index:200;pointer-events:none;transform:rotate(-3deg) scale(1.05);box-shadow:0 18px 40px rgba(0,0,0,.3);cursor:grabbing}
+.gcard.bad{animation:shake .4s}
+@keyframes shake{20%,60%{transform:translateX(-8px)}40%,80%{transform:translateX(8px)}}
+.gstat{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:12px;font-weight:700;color:var(--mute)}
+.gdone{text-align:center;padding:24px}
+.gdone b{font-family:Anton,sans-serif;font-weight:400;font-size:56px;color:var(--redt);display:block;line-height:1}
+/* linimasa */
+.tlbar{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 16px}
+.tlbar button{min-height:42px;padding:0 16px;border-radius:999px;border:2px solid rgba(255,255,255,.3);background:transparent;color:#fff;font-weight:700}
+.tlbar button.on{background:#ffd27a;border-color:#ffd27a;color:#1d1a16}
+.tl{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 2px 18px;scrollbar-width:thin;-webkit-overflow-scrolling:touch;position:relative}
+.tl>article{flex:0 0 min(300px,82%);scroll-snap-align:start;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-top:5px solid var(--c,#ffd27a);border-radius:18px;padding:20px;color:#f1ebe1;transition:transform .25s,background .25s}
+.tl>article:hover{transform:translateY(-4px);background:rgba(255,255,255,.12)}
+.tl>article.hide{display:none}
+.tl time{font-family:Anton,sans-serif;font-size:30px;display:block;line-height:1.1;margin:8px 0 6px}
+.tl p{color:#e5ddcf;font-size:15px;margin:0}
+.tl .go{display:inline-block;margin-top:10px;font-size:14px;font-weight:800;color:#ffd27a;background:none;border:0;padding:0;text-decoration:underline}
+.tlnav{display:flex;gap:10px}
+.tlnav button{width:48px;height:48px;border-radius:50%;border:2px solid rgba(255,255,255,.4);background:transparent;color:#fff;font-size:20px}
+/* tabel vs */
+.vsw{display:grid;gap:10px}
+.vrow{display:grid;grid-template-columns:150px minmax(0,1fr) minmax(0,1fr);gap:10px}
+.vrow>div{border-radius:14px;padding:14px 16px;background:var(--paper);border:1px solid var(--line);transition:transform .2s}
+.vrow>div:first-child{background:var(--ink);color:var(--bg);font-weight:800;border:0}
+.vrow.h>div{font-family:Anton,sans-serif;font-size:22px;color:#fff;border:0}
+.vrow.h>div:nth-child(2){background:var(--blue)}.vrow.h>div:nth-child(3){background:var(--red)}
+.vrow:not(.h):hover>div{transform:translateY(-2px)}
+.vrow .k2{border-left:5px solid var(--blue)}.vrow .n2{border-left:5px solid var(--red)}
+/* kuis */
+.quiz{max-width:840px;margin:0 auto}
+.qhead{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px;color:#f6e3ec;font-weight:700}
+.qprog{height:10px;background:rgba(255,255,255,.18);border-radius:99px;overflow:hidden;flex:1}
+.qprog i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),#ffd27a);width:0;transition:width .4s}
+.qcard{background:var(--paper);color:var(--ink);border-radius:24px;padding:clamp(20px,3vw,34px);box-shadow:0 20px 50px rgba(0,0,0,.3)}
+.qcard h3{font-size:clamp(19px,2.4vw,24px);line-height:1.35}
+.fb{border-radius:14px;padding:12px 16px;background:var(--bg);display:none}
+.fb.show{display:block;animation:pop .35s ease}
+.streak{display:inline-flex;gap:6px;align-items:center;background:rgba(255,210,122,.2);border-radius:999px;padding:4px 12px}
+.score{text-align:center}
+.score .big{font-family:Anton,sans-serif;font-size:clamp(70px,13vw,120px);line-height:1;color:var(--redt)}
+.disc{margin-top:24px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.disc .mini{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.18);color:#f6e3ec;box-shadow:none}
+.disc .mini b{color:var(--gold)}
+footer{background:#120b14;color:#f3e6dc}
+footer p,footer li{color:#cdbfb5;font-size:15px}
+footer ul{padding-left:18px;margin:0}
+footer h3{color:#ffd27a}
+/* HUD */
+.hud{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:80}
+.hudbtn{width:64px;height:64px;border-radius:50%;border:0;background:#1d1a16;color:#fff;box-shadow:0 10px 30px rgba(0,0,0,.35);position:relative;display:grid;place-items:center;transition:transform .2s}
+.hudbtn:hover{transform:scale(1.07)}
+.hudbtn svg{position:absolute;top:0;left:0;width:64px;height:64px;transform:rotate(-90deg)}
+.hudbtn b{font-size:14px;font-weight:800;position:relative}
+.hudbtn.bump{animation:bump .6s}
+@keyframes bump{40%{transform:scale(1.25)}}
+.hudpanel{position:absolute;right:0;bottom:76px;width:min(360px,calc(100vw - 32px));max-height:min(70vh,560px);overflow:auto;background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:22px;box-shadow:0 24px 60px rgba(0,0,0,.35);padding:18px;display:none}
+.hudpanel.open{display:block;animation:pop .3s ease}
+.hudpanel ul{list-style:none;margin:10px 0;padding:0;display:grid;gap:8px}
+.hudpanel li{display:grid;grid-template-columns:40px minmax(0,1fr);gap:10px;align-items:center;padding:8px;border-radius:12px;background:var(--bg)}
+.hudpanel li a{text-decoration:none;font-size:14px;line-height:1.35}
+.hudpanel li a b{display:block;font-size:14px}
+.hudpanel li a small{color:var(--mute)}
+.hudpanel .md{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--chip);color:var(--mute);font-size:18px;font-weight:800}
+.hudpanel li.done .md{background:var(--gold);color:#1d1a16}
+.toast{position:fixed;left:50%;top:76px;transform:translate(-50%,-30px);opacity:0;z-index:95;background:#1d1a16;color:#fff;border:2px solid var(--gold);border-radius:18px;padding:12px 18px;display:flex;gap:12px;align-items:center;box-shadow:0 18px 40px rgba(0,0,0,.35);transition:all .4s;pointer-events:none;max-width:calc(100vw - 32px)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.toast .md{width:40px;height:40px;border-radius:50%;background:var(--gold);color:#1d1a16;display:grid;place-items:center;font-weight:800;flex:none}
+#fx{position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:96}
+/* modal */
+dialog{border:0;border-radius:24px;padding:0;max-width:min(780px,94vw);width:100%;background:var(--paper);color:var(--ink);box-shadow:0 30px 80px rgba(0,0,0,.45)}
+dialog::backdrop{background:rgba(10,10,8,.72)}
+dialog[open]{animation:pop .3s ease}
+.mbody{display:grid;grid-template-columns:240px minmax(0,1fr)}
+.mbody img{width:100%;height:100%;object-fit:cover;object-position:center 20%;min-height:280px;background:#222}
+.mtext{padding:26px;max-height:80vh;overflow:auto}
+.x{position:absolute;right:12px;top:12px;width:44px;height:44px;border-radius:50%;border:0;background:var(--ink);color:var(--bg);font-size:22px;z-index:2}
+/* reveal: only when JS is on */
+.js .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.js .reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rd{stroke-dashoffset:0}.js .reveal{opacity:1;transform:none}.ember{display:none}}
+@media (max-width:1000px){.people{grid-template-columns:repeat(3,minmax(0,1fr))}.why2,.counters,.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.mapgrid,.net{grid-template-columns:1fr}.game{grid-template-columns:1fr 1fr}.game .poolw{grid-column:1/-1;order:-1}}
+@media (max-width:820px){.htext,.head .wrap,.gdetail,.sim,.who,.mbody{grid-template-columns:1fr}.evs,.grid3,.flips,.disc,.doors{grid-template-columns:1fr}.door{min-height:170px}.mbody img{max-height:260px;min-height:0}.vrow{grid-template-columns:1fr 1fr}.vrow>div:first-child{grid-column:1/-1;padding:8px 14px}.vrow.h>div:first-child{display:none}}
+@media (max-width:600px){.two{grid-template-columns:1fr}.people{grid-template-columns:repeat(2,minmax(0,1fr))}.pcard .face{min-height:250px}.why2{grid-template-columns:1fr}.map{aspect-ratio:1/1}.brand span{display:none}.bin{min-height:130px;padding:14px}.bin h3{font-size:22px}.cmp thead{display:none}.cmp tr{display:block;padding:12px 0;border-bottom:1px solid #343b27}.cmp td{display:block;border:0;padding:3px 0}.cmp td[data-l]::before{content:attr(data-l)': ';color:#b9cd7c;font-weight:700}.cmp td:first-child::before{content:none}.mapbar .tour{margin-left:0}.vrow{grid-template-columns:1fr}.hero h1{font-size:44px}.faces{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<nav class="top" aria-label="Navigasi bab">
+ <div class="wrap">
+  <a class="brand" href="#beranda"><i></i><span>Sejarah XI</span></a>
+  <div class="links" id="links">
+   <a href="#beranda">Beranda</a><a href="#pengantar">Pengantar</a><a href="#kooperatif">Kooperatif</a><a href="#bawah-tanah">Bawah Tanah</a><a href="#perlawanan">Perlawanan</a><a href="#peta">Peta</a><a href="#main">Main</a><a href="#linimasa">Linimasa</a><a href="#perbandingan">Rangkuman</a><a href="#kuis">Kuis</a>
+  </div>
+ </div>
+</nav>
+
+<header class="hero" id="beranda">
+ <div class="stars" aria-hidden="true"></div>
+ <div id="embers" aria-hidden="true"></div>
+ <div class="htext">
+  <div>
+   <span class="tag">Sejarah Kelas XI · TP 3.3 · 1942–1945</span>
+   <h1>Strategi Bangsa Indonesia Menghadapi <span>Pendudukan Jepang</span></h1>
+   <div class="typer" aria-hidden="true">Mereka memilih <b id="typer">bekerja sama</b></div>
+   <p class="l">Satu tujuan, dua jalan. Pilih jalanmu, kumpulkan lencana di setiap bab, dan temukan bagaimana keduanya bertemu di Indonesia merdeka.</p>
+  </div>
+  <div class="paths">
+   <a class="path k" href="#kooperatif" data-p="k"><span class="dot"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M3 21h18M5 21V10M19 21V10M9 21V10M15 21V10M2 10l10-6 10 6"/></svg></span><span><b>Jalan kooperatif</b><small>Bekerja sama dengan Jepang sambil menanam nasionalisme</small></span></a>
+   <a class="path n" href="#bawah-tanah" data-p="n"><span class="dot"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M6 21 18 3M9 19l-3-3M4 14l6 6M14 3h4v4"/></svg></span><span><b>Jalan nonkooperatif</b><small>Bergerak di bawah tanah dan mengangkat senjata</small></span></a>
+  </div>
+ </div>
+ <svg class="scene" id="scene" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Ilustrasi jalan bercabang menuju gedung dan rumpun bambu yang bertemu di bukit berbendera Merah Putih">
+  <defs>
+   <radialGradient id="sunG" cx=".5" cy=".4" r=".6"><stop offset="0" stop-color="#ff7a3c"/><stop offset=".7" stop-color="#d4282d"/><stop offset="1" stop-color="#a5121f"/></radialGradient>
+   <linearGradient id="gnd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b4a22"/><stop offset="1" stop-color="#1c2510"/></linearGradient>
+  </defs>
+  <g class="lay" data-d="6"><g class="sun"><circle cx="600" cy="300" r="150" fill="url(#sunG)"/><circle cx="600" cy="300" r="190" fill="#ff8a4c" opacity=".12"/></g></g>
+  <g class="lay" data-d="10"><path d="M0 300 L90 240 L170 280 L260 210 L360 270 L440 230 L520 285 L600 250 L690 290 L780 220 L880 275 L960 235 L1060 280 L1130 245 L1200 270 V520 H0Z" fill="#5a2230" opacity=".85"/></g>
+  <g class="lay" data-d="16">
+   <path d="M0 340 Q160 290 330 322 T640 320 T960 316 T1200 330 V520 H0Z" fill="#55682f"/>
+   <path d="M470 330 Q600 210 730 330Z" fill="#33421c"/><path d="M600 222 Q650 262 730 330 H680 Q650 270 600 222Z" fill="rgba(0,0,0,.18)"/>
+   <line x1="600" y1="228" x2="600" y2="110" stroke="#2a2018" stroke-width="5" stroke-linecap="round"/>
+   <g transform="translate(603 112)"><g class="flag"><rect width="78" height="25" fill="#d1121f"/><rect y="25" width="78" height="25" fill="#fff"/></g></g>
+   <text x="600" y="96" text-anchor="middle" font-family="Anton,sans-serif" font-size="26" fill="#fff3e3">MERDEKA</text>
+  </g>
+  <g class="lay" data-d="24">
+   <g transform="translate(150 300)">
+    <rect x="0" y="30" width="190" height="96" fill="#efe3cb"/><rect x="0" y="30" width="190" height="8" fill="#fff"/>
+    <path d="M-12 32 L95 -14 L202 32Z" fill="#c6b590"/><path d="M95 -14 L202 32 H95Z" fill="rgba(0,0,0,.14)"/>
+    <g fill="#9a8a6c"><rect x="18" y="46" width="14" height="80"/><rect x="58" y="46" width="14" height="80"/><rect x="118" y="46" width="14" height="80"/><rect x="158" y="46" width="14" height="80"/></g>
+    <rect x="80" y="70" width="30" height="56" fill="#6d5c42"/>
+   </g>
+   <g stroke-linecap="round">
+    <g stroke="#26330f" stroke-width="7"><path d="M900 440 L908 250"/><path d="M930 444 L942 228"/><path d="M962 440 L956 262"/><path d="M996 448 L1012 240"/><path d="M1026 444 L1020 276"/><path d="M1060 446 L1074 256"/></g>
+    <g fill="#3f5a1e"><ellipse cx="908" cy="256" rx="42" ry="15" transform="rotate(-20 908 256)"/><ellipse cx="944" cy="232" rx="46" ry="15" transform="rotate(15 944 232)"/><ellipse cx="1010" cy="246" rx="44" ry="15" transform="rotate(-12 1010 246)"/><ellipse cx="976" cy="270" rx="38" ry="13" transform="rotate(25 976 270)"/><ellipse cx="1072" cy="262" rx="40" ry="14" transform="rotate(-18 1072 262)"/></g>
+    <g fill="#7a9a3a"><ellipse cx="922" cy="250" rx="20" ry="6" transform="rotate(-20 922 250)"/><ellipse cx="1020" cy="240" rx="20" ry="6" transform="rotate(-12 1020 240)"/></g>
+   </g>
+  </g>
+  <g class="lay" data-d="34">
+   <path d="M0 410 Q300 380 600 400 T1200 396 V520 H0Z" fill="url(#gnd)"/>
+   <path class="road-base" d="M600 520 V445" stroke-width="70" fill="none"/>
+   <g id="roadK"><path class="road-base rd" d="M600 450 C520 420 330 440 270 418 C230 402 290 372 400 350 C480 336 570 300 600 232" stroke-width="26" fill="none" stroke-linecap="round"/><path class="rd" d="M600 450 C520 420 330 440 270 418 C230 402 290 372 400 350 C480 336 570 300 600 232" stroke="#1d4e89" stroke-width="5" stroke-dasharray="12 12" fill="none"/></g>
+   <g id="roadN"><path class="road-base rd n" d="M600 450 C680 420 900 440 940 416 C980 392 860 370 780 350 C700 330 630 300 600 232" stroke-width="26" fill="none" stroke-linecap="round"/><path class="rd n" d="M600 450 C680 420 900 440 940 416 C980 392 860 370 780 350 C700 330 630 300 600 232" stroke="#b8111d" stroke-width="5" stroke-dasharray="12 12" fill="none"/></g>
+  </g>
+ </svg>
+ <div class="ticker" aria-hidden="true"><div id="ticker"></div></div>
+</header>
+
+<section class="band" id="pengantar">
+ <div class="wrap">
+  <span class="kick" style="color:var(--redt)">Pengantar</span>
+  <h2>Satu tujuan, dua jalan</h2>
+  <p class="lead">Dalam menyikapi pendudukan Jepang, para pejuang Indonesia tidak menempuh satu cara. Perbedaan pandangan melahirkan dua strategi yang berbeda, tetapi sama-sama bermuara pada cita-cita kemerdekaan.</p>
+  <div class="stats">
+   <div class="stat reveal"><b data-count="3">3</b>golongan kooperatif</div>
+   <div class="stat reveal"><b data-count="6">6</b>tokoh bawah tanah</div>
+   <div class="stat reveal"><b data-count="7">7</b>perlawanan rakyat</div>
+   <div class="stat reveal"><b data-count="11">11</b>titik di peta</div>
+  </div>
+  <div class="two">
+   <a class="way k reveal" href="#kooperatif"><h3>Kooperatif</h3><p>Bekerja sama dengan Pemerintah Pendudukan Jepang, lalu memanfaatkan organisasi bentukan Jepang untuk kepentingan bangsa.</p><ul><li>Golongan moderat · Gerakan 3A</li><li>Golongan nasionalis · Putera, Jawa Hokokai, Suishintai</li><li>Golongan Islam · MIAI</li></ul><span class="go">Masuk jalan ini →</span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6"><path d="M3 21h18M5 21V10M19 21V10M9 21V10M15 21V10M2 10l10-6 10 6"/></svg></a>
+   <a class="way n reveal" href="#bawah-tanah"><h3>Nonkooperatif</h3><p>Menolak bekerja sama dan melawan, dianggap sebagian rakyat sebagai cara terbaik mengusir Jepang.</p><ul><li>Gerakan bawah tanah · sembunyi-sembunyi</li><li>Perlawanan rakyat · terbuka dan bersenjata</li></ul><span class="go">Masuk jalan ini →</span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6"><path d="M6 21 18 3M9 19l-3-3M4 14l6 6M14 3h4v4"/></svg></a>
+  </div>
+  <div class="mission-intro reveal">
+   <svg class="medal" viewBox="0 0 54 54"><circle cx="27" cy="30" r="20" fill="#e0a526"/><circle cx="27" cy="30" r="14" fill="none" stroke="#fff6" stroke-width="2"/><path d="M18 4h8l3 10h-8zM36 4h-8l-3 10h8z" fill="#b8111d"/><text x="27" y="36" text-anchor="middle" font-family="Anton,sans-serif" font-size="16" fill="#1d1a16">★</text></svg>
+   <div><b>Ada 9 misi belajar di website ini.</b> Selesaikan permainan, simulasi, dan penjelajahan di tiap bab untuk mengumpulkan lencana. Pantau kemajuanmu lewat tombol bulat di pojok kanan bawah.</div>
+  </div>
+ </div>
+</section>
+
+<section class="band head hk" id="kooperatif">
+ <svg class="big" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.2"><path d="M3 21h18M5 21V10M19 21V10M9 21V10M15 21V10M2 10l10-6 10 6"/></svg>
+ <div class="wrap">
+  <div><span class="kick">Bab A</span><h2>Strategi kooperatif</h2><p>Kelompok moderat, nasionalis, dan Islam memilih bekerja sama dengan Pemerintah Pendudukan Jepang. Di permukaan mereka membantu Jepang, di dalamnya mereka menyiapkan bangsa untuk merdeka.</p></div>
+  <div class="note"><b>Misi:</b> buka ketiga pintu golongan, balik kartu rencana Jepang, dan ambil keputusan dalam simulasi 1943.</div>
+ </div>
+</section>
+<section class="band" style="padding-top:22px">
+ <div class="wrap">
+  <h3>Pilih pintu golongan</h3>
+  <div class="doors" id="doors"></div>
+  <div class="card gdetail" id="gdetail" aria-live="polite"></div>
+
+  <h3 style="margin-top:40px">Mengapa mau bekerja sama?</h3>
+  <div class="grid3">
+   <div class="mini reveal"><svg viewBox="0 0 40 40" fill="none" stroke="var(--bluet)" stroke-width="3" stroke-linecap="round"><path d="M20 4 L34 10 V20 C34 28 28 34 20 37 C12 34 6 28 6 20 V10Z"/><path d="M14 20l4 4 8-8"/></svg><b>Melindungi rakyat</b><p>Pemerintah Pendudukan Jepang bersikap keras dan sangat kejam. Kerja sama dipilih untuk menghindari pertumpahan darah.</p></div>
+   <div class="mini reveal"><svg viewBox="0 0 40 40" fill="none" stroke="var(--bluet)" stroke-width="3" stroke-linecap="round"><rect x="5" y="12" width="30" height="20" rx="3"/><path d="M14 12V8h12v4M5 21h30"/></svg><b>Memanfaatkan organisasi</b><p>Organisasi bentukan Jepang menjadi wadah resmi untuk berkumpul, berpidato, dan menggerakkan massa.</p></div>
+   <div class="mini reveal"><svg viewBox="0 0 40 40" fill="none" stroke="var(--bluet)" stroke-width="3" stroke-linecap="round"><path d="M8 34V6M8 7h20l-4 6 4 6H8"/></svg><b>Melanjutkan perjuangan</b><p>Melalui organisasi itu para tokoh menanamkan nasionalisme dan meneruskan perjuangan menuju kemerdekaan.</p></div>
+  </div>
+
+  <h3 style="margin-top:40px">Rencana Jepang vs kenyataan</h3>
+  <p class="lead" style="margin-top:-4px">Ketuk tiap kartu untuk membaliknya.</p>
+  <div class="flips" id="flips"></div>
+
+  <h3 style="margin-top:40px">Simulasi: kalau kamu di sana</h3>
+  <div id="sim1"></div>
+ </div>
+</section>
+
+<section class="band head hb" id="bawah-tanah" style="--next:#171a10">
+ <svg class="big" viewBox="0 0 40 40" fill="none" stroke="#fff" stroke-width="1.4"><rect x="6" y="16" width="28" height="18" rx="3"/><path d="M12 16 30 6"/><circle cx="14" cy="25" r="4"/><path d="M24 22h6M24 28h6"/></svg>
+ <div class="wrap">
+  <div><span class="kick">Bab B.1 · Nonkooperatif</span><h2>Gerakan bawah tanah</h2><p>Perlawanan sembunyi-sembunyi karena ketatnya pengawasan Jepang. Para pelakunya yakin pendudukan tidak akan lama, sebab cepat atau lambat Sekutu akan menang.</p></div>
+  <div class="note"><b>Misi:</b> balik keenam kartu tokoh, lalu tebak tokoh dalam permainan "Siapa aku?".</div>
+ </div>
+</section>
+<section class="band dark" style="padding-top:22px">
+ <div class="wrap">
+  <h3>Wujud perlawanan bawah tanah</h3>
+  <div class="grid3" style="grid-template-columns:repeat(auto-fit,minmax(210px,1fr))">
+   <div class="mini reveal"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="3"><circle cx="20" cy="8" r="4"/><circle cx="7" cy="31" r="4"/><circle cx="33" cy="31" r="4"/><path d="M18 12 9 27M22 12l9 15M11 31h18"/></svg><b>Membangun jejaring</b><p>Menghubungkan kelompok pemuda, asrama, dan tokoh di berbagai kota.</p></div>
+   <div class="mini reveal"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"><path d="M6 16v8h6l12 8V8L12 16Z"/><path d="M29 14c3 3 3 9 0 12"/></svg><b>Propaganda anti-Jepang</b><p>Menyebarkan kecaman terhadap politik Jepang dan janji kemerdekaannya.</p></div>
+   <div class="mini reveal"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M12 28l16-16M10 14l4-4 6 6-4 4zM24 30l6-6"/><circle cx="29" cy="29" r="4"/></svg><b>Sabotase</b><p>Mengganggu kepentingan perang Jepang secara diam-diam.</p></div>
+   <div class="mini reveal"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><rect x="6" y="16" width="28" height="18" rx="3"/><path d="M12 16 30 6"/><circle cx="14" cy="25" r="4"/><path d="M24 22h6M24 28h6"/></svg><b>Menyadap radio Sekutu</b><p>Menyebarluaskan kabar perang yang disembunyikan propaganda Jepang.</p></div>
+  </div>
+
+  <h3 style="margin-top:40px">Kartu tokoh</h3>
+  <p class="lead" style="margin:0">Ketuk foto untuk membalik kartu. Di balik kartu ada tombol kisah lengkap.</p>
+  <div class="people" id="people"></div>
+
+  <h3 style="margin-top:40px">Permainan: siapa aku?</h3>
+  <p class="lead" style="margin:0">Baca petunjuk, lalu pilih fotonya. Makin sedikit petunjuk yang kamu buka, makin besar poinmu.</p>
+  <div class="who" id="who"></div>
+
+  <h3 style="margin-top:40px">Tiga lingkaran utama</h3>
+  <div style="overflow-x:auto"><table class="cmp">
+   <thead><tr><th>Tokoh</th><th>Asal gerakan</th><th>Ciri khas</th><th>Nasib di masa Jepang</th></tr></thead>
+   <tbody>
+    <tr><td><b>Tan Malaka</b></td><td>Dirancang dari luar negeri sejak masa Belanda (Pari, Bangkok)</td><td>Bergerak sendiri dengan nama samaran; sedikit kawan yang mengenalnya</td><td>Tidak tertangkap; membangun jaringan dari tambang Bayah</td></tr>
+    <tr><td><b>Amir Sjarifuddin</b></td><td>Lanjutan gerakan kiri masa Belanda (Gerindo)</td><td>Jaringan anti-fasis, termasuk rencana sabotase</td><td>Ditembus Kempeitai Januari 1943, divonis mati lalu diringankan</td></tr>
+    <tr><td><b>Sutan Sjahrir</b></td><td>Khas produk zaman Jepang</td><td>Gerakan intelektual kaum terpelajar kota di asrama pemuda</td><td>Relatif selamat karena tidak memakai sabotase atau mata-mata</td></tr>
+   </tbody>
+  </table></div>
+
+  <h3 style="margin-top:40px">Jejaring asrama pemuda di Jakarta</h3>
+  <p class="lead" style="margin:0">Asrama menjadi arena diskusi politik. Jaraknya berdekatan, sekitar 15 menit berjalan kaki. Ketuk tiap simpul (skema, bukan skala).</p>
+  <div class="net">
+   <div class="netfig"><svg id="netSvg" viewBox="0 0 420 360" role="img" aria-label="Skema jejaring empat asrama pemuda yang dihubungkan Barisan Pelopor Istimewa"></svg></div>
+   <div class="netpanel" id="netPanel" aria-live="polite"></div>
+  </div>
+  <p class="quote">Gerakan bawah tanah ibarat api dalam sekam, tinggal menunggu waktu untuk berkobar menjadi pekik "Merdeka" setelah Proklamasi.<small>Disarikan dari analisis Ben Anderson dalam Indonesia dalam Arus Sejarah</small></p>
+ </div>
+</section>
+
+<section class="band head hr" id="perlawanan">
+ <svg class="big" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.2"><path d="M6 21 18 3M9 19l-3-3M4 14l6 6M14 3h4v4"/></svg>
+ <div class="wrap">
+  <div><span class="kick">Bab B.2 · Nonkooperatif</span><h2>Perlawanan rakyat</h2><p>Perlawanan fisik dan bersenjata secara terbuka di berbagai daerah, dipicu romusa, penyerahan padi paksa, seikeirei, dan perlakuan sewenang-wenang tentara Jepang.</p></div>
+  <div class="note"><b>Misi:</b> putar kronologi empat perlawanan dan ambil keputusan dalam simulasi Blitar 1945.</div>
+ </div>
+</section>
+<section class="band" style="padding-top:22px">
+ <div class="wrap">
+  <div class="counters">
+   <div class="counter reveal"><b data-count="80000">80.000</b><span>romusa dikerahkan di Kalimantan Barat</span></div>
+   <div class="counter reveal" style="border-top-color:var(--teal)"><b data-count="86">86</b><span>murid Cot Plieng gugur, 10 November 1942</span></div>
+   <div class="counter reveal" style="border-top-color:var(--gold)"><b data-count="20">20</b><span>kuintal padi per hektare wajib diserahkan petani Indramayu</span></div>
+   <div class="counter reveal" style="border-top-color:var(--ink)"><b data-count="6">6</b><span>pemimpin PETA Blitar dijatuhi hukuman mati</span></div>
+  </div>
+  <div class="filters" id="evFilters"></div>
+  <div class="evs" id="evs"></div>
+
+  <h3 style="margin-top:40px">Simulasi: perundingan di Blitar</h3>
+  <div id="sim2"></div>
+
+  <h3 style="margin-top:40px">Mengapa perlawanan mudah dipadamkan?</h3>
+  <div class="why2">
+   <div class="mini reveal"><b>Senjata tidak seimbang</b><p>Rakyat memakai golok, tombak, bambu runcing, dan batu menghadapi senapan, tank, dan pesawat.</p></div>
+   <div class="mini reveal"><b>Rencana bocor</b><p>Intelijen Jepang menggagalkan rencana di Cot Plieng dan Pontianak sebelum perlawanan dimulai.</p></div>
+   <div class="mini reveal"><b>Bersifat lokal</b><p>Ajakan PETA Blitar kepada daidan lain tidak berhasil, sehingga perlawanan berjalan sendiri-sendiri.</p></div>
+   <div class="mini reveal"><b>Tipu muslihat</b><p>Jepang memakai perundingan palsu, sandera keluarga, dan tokoh agama sebagai penengah.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band head hm" id="peta">
+ <svg class="big" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.2"><path d="M9 3 3 6v15l6-3 6 3 6-3V3l-6 3-6-3zM9 3v15M15 6v15"/></svg>
+ <div class="wrap">
+  <div><span class="kick">Peta interaktif</span><h2>Peta strategi dan perlawanan</h2><p>Ketuk titik pada peta, perbesar per pulau, atau tekan <b>Tur peristiwa</b> untuk berkeliling secara berurutan dari 1942 hingga 1945.</p></div>
+  <div class="note"><b>Misi:</b> kunjungi minimal lima titik. Titik yang sudah dikunjungi bercincin emas. Lokasi bersifat perkiraan.</div>
+ </div>
+</section>
+<section class="band" style="padding-top:22px">
+ <div class="wrap">
+  <div class="mapgrid">
+   <div>
+    <div class="mapbar" id="zoom"></div>
+    <div class="map"><svg id="mapSvg" viewBox="0 0 960 360" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Peta Indonesia dengan lokasi peristiwa"></svg></div>
+    <div class="tourbar" id="tourbar"><button class="btn sm" id="tPrev" aria-label="Titik sebelumnya">←</button><button class="btn sm" id="tPause">Jeda</button><button class="btn sm" id="tNext" aria-label="Titik berikutnya">→</button><span class="tp"><i id="tProg"></i></span><span id="tCount"></span></div>
+    <div class="legend" id="legend"></div>
+   </div>
+   <div class="card mpanel" id="mpanel" aria-live="polite"></div>
+  </div>
+ </div>
+</section>
+
+<section class="band head hg" id="main">
+ <svg class="big" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.2"><rect x="3" y="7" width="18" height="12" rx="4"/><path d="M8 11v4M6 13h4M15 12h.01M18 14h.01"/></svg>
+ <div class="wrap">
+  <div><span class="kick">Permainan</span><h2>Pilah strategi</h2><p>Seret setiap kartu ke kotak yang tepat. Di ponsel, ketuk kartu lalu ketuk kotaknya. Bisakah kamu menyelesaikannya tanpa salah?</p></div>
+  <div class="note"><b>Misi:</b> pilah kesepuluh kartu. Kartu yang salah akan kembali ke tengah.</div>
+ </div>
+</section>
+<section class="band" style="padding-top:22px">
+ <div class="wrap" id="gameWrap">
+  <div class="game" id="game">
+   <div class="bin k" data-b="k"><button class="drop" data-b="k" aria-label="Masukkan ke Kooperatif"></button><h3>Kooperatif</h3><small>bekerja sama dengan Jepang</small><ul></ul></div>
+   <div class="poolw"><div class="pool" id="pool" aria-label="Kartu yang belum dipilah"></div><div class="gstat"><span id="gLeft"></span><span id="gErr"></span><button class="btn sm" id="gReset">Ulangi</button></div></div>
+   <div class="bin n" data-b="n"><button class="drop" data-b="n" aria-label="Masukkan ke Nonkooperatif"></button><h3>Nonkooperatif</h3><small>menolak dan melawan</small><ul></ul></div>
+  </div>
+ </div>
+</section>
+
+<section class="band head ht solo" id="linimasa" style="--next:var(--bg)">
+ <div class="wrap">
+  <span class="kick">Linimasa</span><h2>Jejak 1942–1945</h2>
+  <p>Pilih tahun, geser kartu, atau tekan "lihat di peta" untuk melompat ke lokasinya.</p>
+  <div class="tlbar" id="tlbar"></div>
+  <div class="tl" id="tl" tabindex="0" aria-label="Linimasa peristiwa"></div>
+  <div class="tlnav"><button id="tlPrev" aria-label="Sebelumnya">←</button><button id="tlNext" aria-label="Berikutnya">→</button></div>
+ </div>
+</section>
+
+<section class="band" id="perbandingan">
+ <div class="wrap">
+  <span class="kick" style="color:var(--redt)">Rangkuman</span><h2>Kooperatif vs nonkooperatif</h2>
+  <div class="vsw" id="vsw"></div>
+ </div>
+</section>
+
+<section class="band head hq solo" id="kuis" style="--next:#120b14">
+ <div class="wrap">
+  <div class="quiz">
+   <span class="kick">Evaluasi</span><h2>Uji pemahamanmu</h2>
+   <p>12 soal pilihan ganda, urutan diacak setiap kali. Jawab beruntun dengan benar untuk menjaga apimu tetap menyala.</p>
+   <div class="qhead"><div class="qprog"><i id="qbar"></i></div><span id="qcount"></span><span class="streak" id="streak">🔥 0</span></div>
+   <div class="qcard" id="qcard" aria-live="polite"></div>
+  </div>
+  <h3 style="margin-top:36px;color:#f6e3ec">Pertanyaan diskusi</h3>
+  <div class="disc">
+   <div class="mini"><b>Menilai</b><p style="margin-top:6px">Apakah tokoh kooperatif seperti Soekarno dan Hatta pantas disebut kolaborator? Kemukakan alasanmu dengan bukti dari materi.</p></div>
+   <div class="mini"><b>Membandingkan</b><p style="margin-top:6px">Mengapa gerakan Sjahrir relatif selamat, sedangkan jaringan Amir Sjarifuddin dibongkar Kempeitai?</p></div>
+   <div class="mini"><b>Menghubungkan</b><p style="margin-top:6px">Bagaimana penderitaan romusa dan penyerahan padi memicu perlawanan PETA Blitar dan petani Indramayu?</p></div>
+  </div>
+ </div>
+</section>
+
+<footer class="band">
+ <div class="wrap" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:24px">
+  <div><h3>Strategi Bangsa Indonesia Menghadapi Pendudukan Jepang</h3><p>Media pembelajaran interaktif Sejarah kelas XI, Tujuan Pembelajaran 3.3.</p></div>
+  <div><h3>Sumber materi</h3><ul><li>Bahan ajar TP 3.3 Strategi Bangsa Indonesia Menghadapi Pendudukan Jepang</li><li>Sejarah Nasional Indonesia jilid VI</li><li>Indonesia dalam Arus Sejarah jilid 6</li></ul></div>
+  <div><h3>Gambar dan peta</h3><p>Foto tokoh dan peristiwa dari bahan ajar guru. Peta disusun dari data Natural Earth (domain publik).</p></div>
+ </div>
+</footer>
+
+<div class="hud" id="hud">
+ <div class="hudpanel" id="hudPanel" role="dialog" aria-label="Misi belajar"></div>
+ <button class="hudbtn" id="hudBtn" aria-expanded="false" aria-controls="hudPanel" aria-label="Buka daftar misi"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="28" fill="none" stroke="#ffffff22" stroke-width="5"/><circle id="ring" cx="32" cy="32" r="28" fill="none" stroke="#e0a526" stroke-width="5" stroke-linecap="round" stroke-dasharray="175.9" stroke-dashoffset="175.9" style="transition:stroke-dashoffset .6s"/></svg><b id="hudCount">0/9</b></button>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+<dialog id="dlg"><button class="x" id="dlgX" aria-label="Tutup">×</button><div id="dlgBody"></div></dialog>
+
+<script src="assets/peta.js"></script>
+<script>
+(function(){
+"use strict";
+var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+var esc=function(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
+var RM=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+function store(k,v){try{if(v===undefined)return JSON.parse(localStorage.getItem(k));localStorage.setItem(k,JSON.stringify(v))}catch(e){return null}}
+function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+
+/* ================= MISI & LENCANA ================= */
+var MIS=[
+ {id:'golongan',n:'Diplomat',t:'Buka ketiga pintu golongan kooperatif',go:'#kooperatif'},
+ {id:'flip',n:'Pengamat Jeli',t:'Balik tiga kartu rencana Jepang',go:'#kooperatif'},
+ {id:'sim',n:'Pengambil Keputusan',t:'Selesaikan dua simulasi keputusan',go:'#kooperatif'},
+ {id:'tokoh',n:'Arsiparis',t:'Balik enam kartu tokoh bawah tanah',go:'#bawah-tanah'},
+ {id:'siapa',n:'Detektif Sejarah',t:'Selesaikan permainan "Siapa aku?"',go:'#bawah-tanah'},
+ {id:'krono',n:'Saksi Sejarah',t:'Putar kronologi empat perlawanan',go:'#perlawanan'},
+ {id:'peta',n:'Penjelajah Nusantara',t:'Kunjungi lima titik di peta',go:'#peta'},
+ {id:'pilah',n:'Ahli Strategi',t:'Selesaikan permainan pilah strategi',go:'#main'},
+ {id:'kuis',n:'Pejuang Ilmu',t:'Selesaikan kuis evaluasi',go:'#kuis'}
+];
+var done=store('sbi-misi')||{};
+function drawHud(){
+ var c=MIS.filter(function(m){return done[m.id]}).length;
+ $('#hudCount').textContent=c+'/'+MIS.length;
+ $('#ring').setAttribute('stroke-dashoffset',175.9*(1-c/MIS.length));
+ $('#hudPanel').innerHTML='<p class="lbl">Misi belajar</p><h3 style="margin:0">'+c+' dari '+MIS.length+' lencana</h3><ul>'+MIS.map(function(m,i){return '<li class="'+(done[m.id]?'done':'')+'"><span class="md">'+(done[m.id]?'★':(i+1))+'</span><a href="'+m.go+'"><b>'+esc(m.n)+'</b><small>'+esc(m.t)+'</small></a></li>'}).join('')+'</ul>'+(c===MIS.length?'<p style="margin:0 0 10px"><b>Luar biasa!</b> Semua lencana sudah kamu kumpulkan.</p>':'')+'<button class="btn sm" id="hudReset">Mulai ulang misi</button>';
+ $('#hudReset').onclick=function(){done={};store('sbi-misi',done);drawHud()};
+ $$('#hudPanel a').forEach(function(a){a.onclick=function(){togglePanel(false)}});
+}
+function togglePanel(o){var p=$('#hudPanel');o=o===undefined?!p.classList.contains('open'):o;p.classList.toggle('open',o);$('#hudBtn').setAttribute('aria-expanded',o)}
+$('#hudBtn').onclick=function(){togglePanel()};
+document.addEventListener('click',function(e){if(!e.target.closest('#hud'))togglePanel(false)});
+var toastT;
+function toast(html){var t=$('#toast');t.innerHTML=html;t.classList.add('show');clearTimeout(toastT);toastT=setTimeout(function(){t.classList.remove('show')},3200)}
+function award(id){
+ if(done[id])return;done[id]=1;store('sbi-misi',done);drawHud();
+ var m=MIS.filter(function(x){return x.id===id})[0];
+ toast('<span class="md">★</span><span><b>Lencana '+esc(m.n)+'</b><br><small>'+esc(m.t)+'</small></span>');
+ var b=$('#hudBtn');b.classList.remove('bump');void b.offsetWidth;b.classList.add('bump');
+ confetti(90);
+}
+drawHud();
+
+/* ================= KONFETI ================= */
+var fx=$('#fx'),ctx=fx.getContext&&fx.getContext('2d'),parts=[],fxOn=false;
+function confetti(n){
+ if(RM||!ctx)return;
+ fx.width=innerWidth;fx.height=innerHeight;
+ var cols=['#d1121f','#ffffff','#e0a526','#1d4e89','#ffd27a'];
+ for(var i=0;i<n;i++)parts.push({x:innerWidth/2+(Math.random()-.5)*200,y:innerHeight*.35,vx:(Math.random()-.5)*14,vy:-Math.random()*12-4,s:Math.random()*8+4,r:Math.random()*6,vr:(Math.random()-.5)*.3,c:cols[i%5],l:140});
+ if(!fxOn){fxOn=true;requestAnimationFrame(tickFx)}
+}
+function tickFx(){
+ ctx.clearRect(0,0,fx.width,fx.height);
+ parts=parts.filter(function(p){return p.l>0&&p.y<fx.height+40});
+ parts.forEach(function(p){p.vy+=.35;p.vx*=.99;p.x+=p.vx;p.y+=p.vy;p.r+=p.vr;p.l--;ctx.save();ctx.translate(p.x,p.y);ctx.rotate(p.r);ctx.fillStyle=p.c;ctx.fillRect(-p.s/2,-p.s/4,p.s,p.s/2);ctx.restore()});
+ if(parts.length)requestAnimationFrame(tickFx);else{fxOn=false;ctx.clearRect(0,0,fx.width,fx.height)}
+}
+
+/* ================= HERO ================= */
+(function(){
+ var words=['bekerja sama','bergerak di bawah tanah','mengangkat senjata','menolak seikeirei','menyiapkan kemerdekaan'],wi=0,ci=0,del=false,el=$('#typer');
+ function step(){var w=words[wi];if(!del){ci++;if(ci>w.length){del=true;setTimeout(step,1400);return}}else{ci--;if(ci===0){del=false;wi=(wi+1)%words.length}}el.textContent=w.slice(0,ci)||' ';setTimeout(step,del?35:70)}
+ if(!RM)setTimeout(step,1200);
+ var em=$('#embers');if(!RM){var h='';for(var i=0;i<22;i++){h+='<span class="ember" style="left:'+(Math.random()*100).toFixed(1)+'%;animation-duration:'+(6+Math.random()*7).toFixed(1)+'s;animation-delay:'+(Math.random()*8).toFixed(1)+'s;width:'+(3+Math.random()*4).toFixed(1)+'px;height:'+(3+Math.random()*4).toFixed(1)+'px"></span>'}em.innerHTML=h}
+ var tk=['Gerakan 3A','Putera','Jawa Hokokai','Suishintai','MIAI','Seikeirei','Tan Malaka','Sutan Sjahrir','Amir Sjarifuddin','Asrama Menteng 31','Cot Plieng 1942','Sukamanah 1944','PETA Blitar 1945','Indramayu 1944','Pang Suma','Romusa'];
+ $('#ticker').innerHTML=tk.concat(tk).map(function(t){return '<span>'+esc(t)+'</span>'}).join('');
+ var sc=$('#scene'),lays=$$('.lay',sc);
+ if(!RM&&window.PointerEvent){$('.hero').addEventListener('pointermove',function(e){var r=sc.getBoundingClientRect(),dx=(e.clientX-r.left)/r.width-.5,dy=(e.clientY-r.top)/r.height-.5;lays.forEach(function(l){var d=+l.getAttribute('data-d');l.style.transform='translate('+(-dx*d).toFixed(1)+'px,'+(-dy*d*.4).toFixed(1)+'px)'})})}
+ $$('.path').forEach(function(a){var p=a.getAttribute('data-p');a.addEventListener('mouseenter',function(){sc.classList.add('pick-'+p)});a.addEventListener('mouseleave',function(){sc.classList.remove('pick-'+p)});a.addEventListener('focus',function(){sc.classList.add('pick-'+p)});a.addEventListener('blur',function(){sc.classList.remove('pick-'+p)})});
+})();
+
+/* ================= GOLONGAN ================= */
+var GOL=[
+ {id:'moderat',name:'Golongan moderat',org:'Gerakan 3A',door:'gerakan-3a',imgs:[['gerakan-3a','Para tokoh bersama perwira Jepang pada masa Gerakan 3A']],tokoh:['Mr. Sjamsuddin','Moh. Saleh','K. Sutan Pamuntjak'],
+  text:'Golongan moderat menjadi kelompok pertama yang bekerja sama dengan Jepang dengan mendirikan Gerakan 3A. Gerakan ini membawa semboyan Nippon Pemimpin Asia, Nippon Pelindung Asia, dan Nippon Cahaya Asia, dan dipakai Jepang untuk menarik dukungan rakyat pada awal pendudukan.'},
+ {id:'nasionalis',name:'Golongan nasionalis',org:'Putera, Jawa Hokokai, Suishintai',door:'organisasi-bentukan-jepang',imgs:[['organisasi-bentukan-jepang','Para tokoh di depan Poesat Keboedajaan, salah satu lembaga bentukan Jepang']],tokoh:['Soekarno','Mohammad Hatta','Ki Hajar Dewantara','K.H. Mas Mansur','Mohammad Yamin','Otto Iskandar Dinata','Mr. Sartono','R.P. Soeroso','Boentaran Martoatmojo','G.S.S.J. Ratulangi'],
+  text:'Tokoh-tokoh nasionalis menjadi pemimpin dan anggota berbagai organisasi bentukan Jepang. Lewat Putera, Jawa Hokokai, dan Suishintai (Barisan Pelopor), mereka bisa berpidato di depan rakyat secara resmi dan menyelipkan pesan kebangsaan. Hatta bekerja sama secara hati-hati di Putera bersama Soekarno.'},
+ {id:'islam',name:'Golongan Islam',org:'MIAI (Majelis Islam A\'la Indonesia)',door:'miai-tokoh',imgs:[['miai-gedung','Gedung Majelis Islam A\'la Indonesia (MIAI)'],['miai-tokoh','Tokoh-tokoh golongan Islam pada masa pendudukan Jepang']],tokoh:['K.H. Mas Mansur','K.H. Mohammad Dahlan','K.H. Abdul Wahab Hasbullah'],
+  text:'Jepang menyadari Islam adalah kekuatan penting dalam masyarakat Indonesia, sehingga berupaya menjalin kerja sama melalui MIAI agar umat Islam mendukung kebijakannya. Golongan Islam bersedia bekerja sama, tetapi dengan syarat agama tidak dihina, seperti terlihat dalam penolakan terhadap seikeirei.'}
+];
+var gi=0,gseen={};
+$('#doors').innerHTML=GOL.map(function(g,i){return '<button class="door reveal" data-i="'+i+'" aria-pressed="false"><img src="assets/'+g.door+'.jpg" alt=""><span class="chk">Dibuka ✓</span><span><b>'+esc(g.name)+'</b><small>'+esc(g.org)+'</small></span></button>'}).join('');
+function drawGol(anim){
+ var g=GOL[gi];gseen[gi]=1;
+ $$('.door').forEach(function(d,i){d.classList.toggle('on',i===gi);d.classList.toggle('seen',!!gseen[i]);d.setAttribute('aria-pressed',i===gi)});
+ var fig=g.imgs.length>1?'<figure><div class="duo">'+g.imgs.map(function(m){return '<img src="assets/'+m[0]+'.jpg" alt="'+esc(m[1])+'">'}).join('')+'</div><figcaption>'+esc(g.imgs.map(function(m){return m[1]}).join(' · '))+'</figcaption></figure>':'<figure><img src="assets/'+g.imgs[0][0]+'.jpg" alt="'+esc(g.imgs[0][1])+'"><figcaption>'+esc(g.imgs[0][1])+'</figcaption></figure>';
+ var el=$('#gdetail');el.innerHTML=fig+'<div class="pad"><p class="lbl">'+esc(g.name)+' · organisasi</p><h3 style="font-size:24px">'+esc(g.org)+'</h3><p>'+esc(g.text)+'</p><p class="lbl">Tokoh</p><ul class="pills">'+g.tokoh.map(function(t){return '<li>'+esc(t)+'</li>'}).join('')+'</ul></div>';
+ if(anim){el.classList.remove('anim-in');void el.offsetWidth;el.classList.add('anim-in')}
+ if(Object.keys(gseen).length===3)award('golongan');
+}
+$$('.door').forEach(function(d){d.onclick=function(){gi=+d.getAttribute('data-i');drawGol(true)}});
+drawGol(false);
+
+/* ================= FLIP RENCANA vs KENYATAAN ================= */
+var FL=[
+ ['Gerakan 3A','Menarik simpati rakyat dengan semboyan Nippon Pemimpin, Pelindung, dan Cahaya Asia.','Tokoh moderat ikut di dalamnya untuk melindungi rakyat dari kekejaman pendudukan dan mencari ruang gerak.'],
+ ['Putera, Jawa Hokokai, Suishintai','Mengerahkan tenaga dan dukungan rakyat untuk Perang Asia Timur Raya.','Soekarno, Hatta, dan tokoh nasionalis memakai wadah resmi ini untuk menanamkan nasionalisme dan menyiapkan kemerdekaan.'],
+ ['MIAI','Membuat umat Islam mendukung kebijakan-kebijakan Pemerintah Pendudukan Jepang.','Golongan Islam bekerja sama dengan syarat agama tidak dihina, dan berhasil menolak kewajiban seikeirei.']
+];
+var fseen={};
+$('#flips').innerHTML=FL.map(function(f,i){return '<button class="flipc reveal" data-i="'+i+'" aria-pressed="false"><span class="in"><span class="face f"><span class="stamp">RENCANA JEPANG</span><span class="lbl">'+esc(f[0])+'</span><b>'+esc(f[1])+'</b><span class="hint">↻ Ketuk untuk melihat kenyataan</span></span><span class="face b"><span class="lbl">Yang terjadi</span><b>'+esc(f[2])+'</b><span class="hint">↻ Ketuk untuk kembali</span></span></span></button>'}).join('');
+$$('.flipc').forEach(function(b){b.onclick=function(){var on=!b.classList.contains('on');b.classList.toggle('on',on);b.setAttribute('aria-pressed',on);fseen[b.getAttribute('data-i')]=1;if(Object.keys(fseen).length===3)award('flip')}});
+
+/* ================= SIMULASI ================= */
+var simDone={};
+function makeSim(sel,d){
+ var root=$(sel);
+ root.innerHTML='<div class="card sim reveal"><div class="scene2'+(d.red?' r':'')+'"><p class="lbl" style="color:rgba(255,255,255,.75)">'+esc(d.when)+'</p><h3 style="font-size:24px">'+esc(d.title)+'</h3><p>'+esc(d.setting)+'</p><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.4"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div><div class="pad"><b>'+esc(d.q)+'</b><div class="opts">'+d.opts.map(function(o,i){return '<button class="opt" data-i="'+i+'"><b>'+'ABC'[i]+'</b>'+esc(o[0])+'</button>'}).join('')+'</div><div class="reveal-box" id="'+d.id+'-fb"></div></div></div>';
+ $$('.opt',root).forEach(function(b){b.onclick=function(){
+  var o=d.opts[+b.getAttribute('data-i')];
+  $$('.opt',root).forEach(function(x){x.disabled=true});b.classList.add('pick');
+  var fb=$('#'+d.id+'-fb');fb.innerHTML='<p><b>Pilihanmu:</b> '+esc(o[1])+'</p><p style="margin:0"><b>Yang terjadi dalam sejarah:</b> '+esc(d.truth)+'</p><div style="margin-top:12px"><button class="btn sm" data-again>Coba pilihan lain</button></div>';fb.classList.add('show');
+  $('[data-again]',fb).onclick=function(){$$('.opt',root).forEach(function(x){x.disabled=false;x.classList.remove('pick')});fb.classList.remove('show')};
+  simDone[d.id]=1;if(simDone.s1&&simDone.s2)award('sim');
+ }});
+}
+makeSim('#sim1',{id:'s1',when:'Bandung, 1943',title:'Pertemuan 59 kiai se-Jawa',setting:'Kamu seorang ulama yang diundang ke pertemuan pimpinan Kolonel Horie. Seluruh hadirin diminta berdiri dan melakukan seikeirei, membungkuk ke arah Istana Kaisar di Tokyo. Gerakannya mirip rukuk dalam salat.',q:'Apa yang akan kamu lakukan?',
+ opts:[['Ikut membungkuk agar tetap aman','Kamu selamat, tetapi kehilangan kesempatan menegaskan bahwa ibadah hanya untuk Allah. Banyak ulama saat itu enggan karena merasa seikeirei identik dengan rukuk.'],['Tetap duduk dan menjelaskan alasanmu','Sikap ini berisiko, tetapi tegas dan berprinsip, persis seperti yang dilakukan seorang tokoh dalam pertemuan itu.'],['Diam-diam keluar ruangan','Kamu menghindari konflik, tetapi pesanmu tidak terdengar. Keberatan umat Islam baru didengar ketika disampaikan secara terbuka.']],
+ truth:'Haji Abdul Karim Amrullah tetap duduk ketika hadirin berdiri untuk seikeirei. K.H. Mas Mansur kemudian menegaskan umat Islam mau bekerja sama asal agama tidak dihina. Pada Oktober 1943, Jepang mengakui seikeirei bertentangan dengan Islam dan membebaskan umat Islam darinya dalam pertemuan keagamaan.'});
+makeSim('#sim2',{id:'s2',red:true,when:'Blitar, Februari 1945',title:'Tawaran Kolonel Katagiri',setting:'Kamu anggota pasukan Shodancho Muradi yang memberontak bersama Supriyadi. Pasukan Jepang mengepung, tetapi Kolonel Katagiri mengajak berunding dan menjanjikan pengampunan jika kalian kembali ke markas.',q:'Apakah kamu menerima tawaran itu?',
+ opts:[['Terima, karena janji perwira Jepang bisa dipercaya','Banyak prajurit berpikir sama karena lelah dan terkepung. Sayangnya, kepercayaan inilah yang dimanfaatkan Jepang.'],['Tolak dan terus bertahan di Gunung Kelud','Bertahan berarti menghadapi pasukan yang jauh lebih kuat dengan perbekalan terbatas. Pasukan Supriyadi pun makin lama makin berkurang.'],['Minta jaminan tertulis lebih dulu','Pilihan cerdas, tetapi dalam keadaan perang jaminan apa pun bisa diingkari oleh pihak yang lebih kuat.']],
+ truth:'Pasukan Muradi menerima perundingan, tetapi Jepang melanggar janjinya. Para pemimpin ditangkap, disiksa, lalu diadili Mahkamah Militer Jepang di Jakarta; enam orang dihukum mati. Nasib Supriyadi tidak pernah diketahui.'});
+
+/* ================= TOKOH ================= */
+var PPL=[
+ {n:'Tan Malaka',r:'Lingkaran pertama',img:'tan-malaka',life:'1897–1949',f:['Di luar negeri 1922–1942','Kerani tambang batu bara Bayah','Nama samaran Ilyas Hussein'],p:['Ibrahim Datuk Tan Malaka adalah tokoh pergerakan dengan reputasi internasional paling menonjol. Sejak 1922 ia tidak pernah berada di Indonesia hingga Jepang datang.','Ia menentang pemberontakan PKI 1926/1927 karena menilainya tergesa-gesa dan tanpa persiapan. Setelah itu ia memutus hubungan dengan PKI dan mendirikan Partai Republik Indonesia (Pari) di Bangkok untuk melatih kader bawah tanah.','Ketika Jepang menduduki Singapura (Februari 1942), sahabatnya menyelundupkannya ke Medan. Sekitar Juli 1942 ia tiba di Jakarta dan hidup miskin di Rawajati, Cililitan, tanpa mengungkap jati dirinya.','Akhir 1943 ia bekerja sebagai kerani di tambang batu bara Sumitomo di Bayah, Banten selatan. Dari sinilah ia membangun jaringan bawah tanah, karena pekerjaannya memungkinkan bepergian ke berbagai daerah di Jawa.','Dengan nama samaran Ilyas Hussein, ia konon tinggal di rumah Soekarni saat peristiwa Rengasdengklok. Ia menolak tawaran menjadi menteri dalam kabinet pertama.']},
+ {n:'Amir Sjarifuddin',r:'Lingkaran kedua',img:'amir-sjarifuddin',life:'1907–1949',f:['Pemimpin Gerindo','Ditangkap Kempeitai Januari 1943','Vonis mati diringankan'],p:['Bekas pemimpin pusat Gerindo (Gerakan Rakyat Indonesia), partai paling kiri yang diizinkan berdiri pada 1937. Gerindo menilai bahaya fasisme lebih mendesak dilawan daripada kolonialisme yang makin tua.','Pada 1939 ia ditangkap Belanda. Ia kemudian menerima tawaran bekerja sama dan mendapat dana untuk membangun gerakan bawah tanah guna menyabotase invasi Jepang.','Januari 1943 Kempeitai menembus organisasinya. Ia ditangkap dan kabarnya disiksa berat selama setahun.','Februari 1944 ia bersama 53 orang lain dijatuhi hukuman berat; Amir divonis mati. Atas permintaan Soekarno dan Hatta, hukumannya diringankan menjadi penjara seumur hidup. Ia bebas setelah Jepang kalah.']},
+ {n:'Sutan Sjahrir',r:'Lingkaran ketiga',img:'sutan-sjahrir',life:'1909–1966',f:['Tokoh PNI Baru bersama Hatta','Berbasis asrama pemuda','Gerakan bercorak intelektual'],p:['Mantan tokoh PNI Baru bersama Hatta. Keduanya ditawan Belanda, dibuang ke Boven Digoel, dipindah ke Banda Neira, lalu ke Sukabumi menjelang kejatuhan Belanda.','Saat Hatta bekerja sama dengan Jepang secara hati-hati, Sjahrir menghilang dari permukaan dan membina gerakan bawah tanah bersama aktivis pemuda yang menjadikan asrama sebagai basis.','Gerakannya khas produk zaman Jepang: bercorak intelektual, beranggotakan kaum terpelajar kota, berisi pertukaran informasi, rapat gelap tentang masa depan Indonesia, perkiraan rencana Sekutu, dan kecaman terhadap politik Jepang.','Karena tidak memakai aksi sabotase atau mata-mata, gerakannya relatif selamat dari nasib tragis seperti jaringan Amir.']},
+ {n:'Wikana',r:'Asrama Indonesia Merdeka',img:'wikana',life:'1914–1966',f:['Mantan aktivis Gerindo','Ditangkap Belanda 1940','Tokoh Asrama Kebon Sirih 80'],p:['Mantan aktivis Gerindo yang pernah ditangkap Belanda pada 1940 karena dituduh membantu menyebarkan brosur Menara Merah milik kelompok komunis ilegal.','Pada masa Jepang ia menjadi salah satu tokoh berpengaruh di lingkaran pemuda Asrama Indonesia Merdeka, Jalan Kebon Sirih 80, bersama Mr. Achmad Soebardjo.','Bahan ajar mencatatnya sebagai tokoh gerakan bawah tanah dari kalangan kiri bersama Sjahrir dan Amir Sjarifuddin.']},
+ {n:'Soekarni',r:'Asrama Menteng 31',img:'soekarni',life:'1916–1971',f:['Tokoh Asrama Menteng Raya 31','Pegawai Sendenbu','Rumahnya disinggahi Tan Malaka'],p:['Salah satu dari dua tokoh paling menonjol di Asrama Menteng Raya 31. Ia bekerja sebagai pegawai Sendenbu (Departemen Propaganda Jepang).','Kelompok Menteng 31 terdiri dari aktivis yang sudah berpolitik sejak akhir masa Belanda, terutama dari PNI Baru dan Gerindo, dan umumnya pengagum Tan Malaka.','Rumahnya di Jakarta konon menjadi tempat tinggal Tan Malaka, yang menyamar sebagai Ilyas Hussein, saat peristiwa Rengasdengklok.']},
+ {n:'Chaerul Saleh',r:'Asrama Menteng 31',img:'chaerul-saleh',life:'1916–1967',f:['Tokoh Asrama Menteng Raya 31','Pegawai Sendenbu','Ditemui Tan Malaka Agustus 1945'],p:['Bersama Soekarni, ia tokoh paling menonjol di Asrama Menteng Raya 31 dan juga pegawai Sendenbu.','Asrama ini sebenarnya didirikan Jepang untuk mencetak kader pemuda berorientasi Jepang, tetapi justru menjadi tempat tumbuhnya pemuda radikal yang membina ratusan pemuda Jakarta lewat kursus politik dan latihan bambu runcing.','Awal Agustus 1945 Tan Malaka sempat menemuinya di Jakarta tanpa membuka identitasnya.']}
+];
+var pseen={};
+$('#people').innerHTML=PPL.map(function(p,i){return '<div class="pcard reveal" data-i="'+i+'" role="button" tabindex="0" aria-pressed="false" aria-label="Kartu '+esc(p.n)+'"><div class="in"><div class="face f"><img src="assets/'+p.img+'.jpg" alt="Foto '+esc(p.n)+'"><span><b>'+esc(p.n)+'</b><small>'+esc(p.r)+'</small></span></div><div class="face b"><b style="font-size:15px;color:#b9cd7c">'+esc(p.n)+' · '+esc(p.life)+'</b><ul>'+p.f.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul><button class="btn" data-story="'+i+'">Kisah lengkap</button></div></div></div>'}).join('');
+var dlg=$('#dlg');
+function openDlg(html){$('#dlgBody').innerHTML=html;if(dlg.showModal){try{dlg.showModal()}catch(e){dlg.setAttribute('open','')}}else dlg.setAttribute('open','')}
+function closeDlg(){if(dlg.close)dlg.close();else dlg.removeAttribute('open')}
+$('#dlgX').onclick=closeDlg;dlg.addEventListener('click',function(e){if(e.target===dlg)closeDlg()});
+function story(i){var p=PPL[i];openDlg('<div class="mbody"><img src="assets/'+p.img+'.jpg" alt="Foto '+esc(p.n)+'"><div class="mtext"><p class="lbl">'+esc(p.r)+' · '+esc(p.life)+'</p><h3 style="font-size:28px">'+esc(p.n)+'</h3>'+p.p.map(function(t){return '<p>'+esc(t)+'</p>'}).join('')+'</div></div>')}
+$$('.pcard').forEach(function(c){
+ function flip(){var on=!c.classList.contains('on');c.classList.toggle('on',on);c.setAttribute('aria-pressed',on);pseen[c.getAttribute('data-i')]=1;if(Object.keys(pseen).length===6)award('tokoh')}
+ c.addEventListener('click',function(e){if(e.target.closest('[data-story]')){e.stopPropagation();story(+e.target.closest('[data-story]').getAttribute('data-story'));return}flip()});
+ c.addEventListener('keydown',function(e){if(e.target===c&&(e.key==='Enter'||e.key===' ')){e.preventDefault();flip()}});
+});
+
+/* ================= SIAPA AKU ================= */
+var WHO=[
+ [0,['Aku berada di luar negeri selama 20 tahun, 1922–1942.','Aku pernah mendirikan Partai Republik Indonesia (Pari) di Bangkok.','Aku bekerja di tambang batu bara Bayah dengan nama Ilyas Hussein.']],
+ [1,['Aku pernah memimpin Gerindo, partai paling kiri yang diizinkan Belanda.','Jaringanku dibongkar Kempeitai pada Januari 1943.','Vonis matiku diringankan berkat permintaan Soekarno dan Hatta.']],
+ [2,['Aku pernah dibuang ke Boven Digoel dan Banda Neira bersama Hatta.','Gerakanku bercorak intelektual dan berbasis asrama pemuda.','Aku menolak bekerja sama, tetapi pernah berceramah di asrama bentukan Maeda.']],
+ [3,['Pada 1940 aku ditangkap Belanda karena brosur Menara Merah.','Aku mantan aktivis Gerindo.','Aku berpengaruh di Asrama Indonesia Merdeka, Kebon Sirih 80.']],
+ [4,['Aku lahir pada 1916 dan bekerja di Sendenbu.','Aku tokoh menonjol Asrama Menteng Raya 31.','Tan Malaka konon tinggal di rumahku saat peristiwa Rengasdengklok.']],
+ [5,['Aku lahir pada 1916 dan juga pegawai Sendenbu.','Bersama Soekarni, aku tokoh paling menonjol di Menteng 31.','Awal Agustus 1945, Tan Malaka menemuiku tanpa membuka identitasnya.']]
+];
+var wr=0,wc=1,wpts=0,word=shuffle(WHO.map(function(w,i){return i}));
+function drawWho(){
+ var root=$('#who');
+ if(wr>=WHO.length){root.innerHTML='<div class="q" style="grid-column:1/-1;text-align:center"><p class="lbl" style="color:#c2bcab">Permainan selesai</p><h3 style="font-size:46px;font-family:Anton,sans-serif;font-weight:400">'+wpts+' / '+(WHO.length*3)+' poin</h3><p style="margin:0 auto 14px">'+(wpts>=14?'Kamu detektif sejarah sejati!':'Bagus! Balik lagi kartu tokoh untuk mengasah ingatanmu.')+'</p><button class="btn gold" id="whoAgain">Main lagi</button></div>';$('#whoAgain').onclick=function(){wr=0;wc=1;wpts=0;word=shuffle(word);drawWho()};award('siapa');return}
+ var w=WHO[word[wr]];
+ root.innerHTML='<div class="q"><div class="score-line"><span>Ronde '+(wr+1)+' / '+WHO.length+'</span><span>Poin: '+wpts+'</span></div><h3 style="margin-top:10px">Siapa aku?</h3><ul class="clues">'+w[1].slice(0,wc).map(function(c,i){return '<li><b>Petunjuk '+(i+1)+'</b>'+esc(c)+'</li>'}).join('')+'</ul>'+(wc<3?'<button class="btn sm" id="moreClue" style="border-color:#b9cd7c;color:#ece7da">Buka petunjuk berikutnya (−1 poin)</button>':'<p class="lbl" style="color:#c2bcab">Semua petunjuk terbuka. Nilai jawaban benar: 1 poin.</p>')+'<div id="whoFb" style="margin-top:12px"></div></div><div class="faces">'+PPL.map(function(p,i){return '<button data-i="'+i+'"><img src="assets/'+p.img+'.jpg" alt=""><span>'+esc(p.n)+'</span></button>'}).join('')+'</div>';
+ var mc=$('#moreClue');if(mc)mc.onclick=function(){wc++;drawWho()};
+ $$('.faces button',root).forEach(function(b){b.onclick=function(){
+  var i=+b.getAttribute('data-i'),ok=i===w[0],gain=ok?4-wc:0;wpts+=gain;
+  $$('.faces button',root).forEach(function(x){x.disabled=true;if(+x.getAttribute('data-i')===w[0])x.classList.add('ok')});if(!ok)b.classList.add('no');
+  $('#whoFb').innerHTML='<p style="margin:0 0 10px"><b style="color:'+(ok?'#7fd68c':'#ff8f8f')+'">'+(ok?'Tepat! +'+gain+' poin.':'Belum tepat.')+'</b> Jawabannya '+esc(PPL[w[0]].n)+'.</p><button class="btn gold sm" id="whoNext">'+(wr+1<WHO.length?'Ronde berikutnya':'Lihat hasil')+'</button>';
+  if(mc)mc.disabled=true;
+  $('#whoNext').onclick=function(){wr++;wc=1;drawWho()};
+ }});
+}
+drawWho();
+
+/* ================= JEJARING ASRAMA ================= */
+var NET=[
+ {x:210,y:180,r:46,lb:'',n:'Barisan Pelopor Istimewa',s:'Penghubung',d:'Sekitar seratus pemuda pilihan yang direkrut dari semua asrama, dengan kelompok Menteng 31 paling dominan. Dipimpin Sudiro, anggota kelompok Kaigun yang juga pengawal dan utusan pribadi Soekarno.',t:['Sudiro']},
+ {x:84,y:84,r:34,lb:'Prapatan 10',n:'Asrama Prapatan 10',s:'Mahasiswa kedokteran',d:'Dihuni mahasiswa Ika Daigaku (Sekolah Tinggi Kedokteran), satu-satunya perguruan tinggi yang diizinkan tetap buka. Orientasi berpikirnya condong ke Barat dan berada di bawah pengaruh Sjahrir.',t:['Soedjatmoko','Daan Jahja','Subadio Sastrosatomo','Sudarpo Sastrosatomo','Eri Soedewo','Abu Bakar Lubis']},
+ {x:336,y:84,r:34,lb:'Menteng 31',n:'Asrama Menteng Raya 31',s:'Didirikan Sendenbu',d:'Didirikan Departemen Propaganda Jepang untuk mencetak kader pemuda berorientasi Jepang, dengan instruktur Soekarno, Sunario, dan Amir Sjarifuddin. Anggotanya aktivis PNI Baru dan Gerindo, membina ratusan pemuda lewat kursus politik dan latihan bambu runcing.',t:['Chaerul Saleh','Soekarni','Adam Malik','A.M. Hanafi','Pandu Kartawiguna','Maruto Nitimihardjo']},
+ {x:336,y:276,r:34,lb:'Kebon Sirih 80',n:'Asrama Indonesia Merdeka',s:'Kebon Sirih 80 · Okt 1944',d:'Didirikan atas bantuan Laksamana Tadashi Maeda (Angkatan Laut Jepang) setelah janji kemerdekaan Perdana Menteri Koiso. Hampir semua pemimpin terkemuka diundang menjadi instruktur, termasuk Sjahrir yang anti-Jepang.',t:['Mr. Achmad Soebardjo','Wikana']},
+ {x:84,y:276,r:34,lb:'Baperpi',n:'Asrama Baperpi',s:'Menteng 32 → Cikini 71',d:'Badan Perwakilan Pelajar Indonesia menampung pelajar dan mahasiswa yang sekolahnya ditutup Jepang. Tempat diskusi politik tentang keadaan negeri, jalannya perang, dan cita-cita Indonesia.',t:['Pelajar dan mahasiswa putus sekolah']}
+];
+var ni=0;
+function drawNet(){
+ var c=NET[0];
+ $('#netSvg').innerHTML='<g stroke="#6b7a48" stroke-width="2.5" stroke-dasharray="6 8">'+NET.slice(1).map(function(n){return '<line x1="'+c.x+'" y1="'+c.y+'" x2="'+n.x+'" y2="'+n.y+'">'+(RM?'':'<animate attributeName="stroke-dashoffset" from="28" to="0" dur="1.4s" repeatCount="indefinite"/>')+'</line>'}).join('')+'</g>'+NET.map(function(n,i){var ty=n.y>180?n.y+n.r+26:n.y-n.r-14;return '<g class="node'+(i===ni?' on':'')+'" data-i="'+i+'" tabindex="0" role="button" aria-label="'+esc(n.n)+'"><circle cx="'+n.x+'" cy="'+n.y+'" r="'+(n.r+8)+'" fill="rgba(185,205,124,.15)"/><circle class="c" cx="'+n.x+'" cy="'+n.y+'" r="'+n.r+'" fill="'+(i===0?'#b8111d':'#3c4628')+'" stroke="#b9cd7c" stroke-width="2"/><text class="in2" x="'+n.x+'" y="'+(n.y+6)+'" text-anchor="middle" fill="#fff" font-weight="800" font-size="'+(i===0?18:15)+'">'+(i===0?'BPI':'Asrama')+'</text>'+(n.lb?'<text x="'+n.x+'" y="'+ty+'" text-anchor="middle" fill="#ece7da" font-size="17" font-weight="700">'+esc(n.lb)+'</text>':'')+'</g>'}).join('');
+ var n=NET[ni];
+ $('#netPanel').innerHTML='<p class="lbl" style="color:#c2bcab">'+esc(n.s)+'</p><h3>'+esc(n.n)+'</h3><p>'+esc(n.d)+'</p><p class="lbl" style="color:#c2bcab">Tokoh</p><p style="margin:0">'+n.t.map(esc).join(' · ')+'</p>';
+ $$('#netSvg .node').forEach(function(g){var f=function(){ni=+g.getAttribute('data-i');drawNet()};g.addEventListener('click',f);g.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();f()}})});
+}
+drawNet();
+
+/* ================= PERLAWANAN ================= */
+var CAT={agama:['Kalangan agama','#0e7472'],militer:['Kalangan militer','#b8111d'],petani:['Kalangan petani','#c48612'],rakyat:['Rakyat daerah','#8a3b12'],bawah:['Bawah tanah','#4b5a22'],koop:['Kooperatif','#1d4e89'],umum:['Peristiwa umum','#6b6357']};
+var EV=[
+ {id:'cotplieng',c:'agama',t:'Perlawanan rakyat Aceh di Cot Plieng',w:'November 1942',pl:'Cot Plieng, dekat Lhokseumawe, Aceh',lead:'Teungku Abdul Jalil',lat:5.15,lon:97.12,img:'perlawanan-aceh',
+  s:'Ulama muda pemimpin madrasah di Cot Plieng ini menolak mobilisasi ulama untuk Jepang, prihatin atas romusa, dan menentang seikeirei yang dianggapnya mengubah kiblat ke arah matahari. Ia menyerukan jihad fi sabilillah dan mengajak muridnya membaca Hikayat Perang Sabil.',
+  k:[['7 November 1942','Komandan Kenpeitai Lhokseumawe, Hayashi, datang ke Cot Plieng untuk berunding, tetapi ditombak pengawal Abdul Jalil dan melarikan diri.'],['10 November 1942','Jepang mengerahkan pasukan bersenjata modern dari Bireuen dan Lhokseumawe. Pertahanan santri bersenjata tradisional jatuh; masjid dan rumah dibakar, 86 murid gugur.'],['13 November 1942','Abdul Jalil dan pengikutnya yang menyingkir ditembaki saat menunaikan salat. Ia gugur bersama 19 pengikut. Bahan ajar menyebut tempatnya Buloh Blang Ara, SNI menyebut Blang Gampong Teungah.']]},
+ {id:'sukamanah',c:'agama',t:'Perlawanan santri Sukamanah, Singaparna',w:'Februari 1944',pl:'Sukamanah, Singaparna, Tasikmalaya',ph:'Sukamanah',lead:'K.H. Zaenal Mustafa',lat:-7.35,lon:108.1,
+  s:'K.H. Zaenal Mustafa memandang Jepang sebagai musuh bangsa, menolak bekerja sama, menolak seikeirei, dan berkali-kali menolak panggilan komandan Kenpeitai Tasikmalaya.',
+  k:[['24 Februari 1944','Polisi Jepang datang untuk menangkapnya, tetapi dihadang para pengikutnya; senjata polisi dirampas.'],['25 Februari 1944','Seusai salat Jumat, ia kembali menolak menghadap dan menolak menyerahkan senjata rampasan. Tiga dari empat anggota Kenpeitai tewas, lalu pecah pertempuran tidak seimbang antara santri dan pasukan Jepang.'],['Sesudahnya','Zaenal Mustafa dan banyak pengikutnya ditangkap. 79 orang dipenjara di Sukamiskin dan 23 orang di Cipinang. Zaenal Mustafa dan 17 orang lainnya dihukum mati. SNI mencatat korban dari pihak rakyat mencapai 198 orang.']]},
+ {id:'blitar',c:'militer',t:'Perlawanan PETA di Blitar',w:'14 Februari 1945',pl:'Blitar, Jawa Timur',lead:'Shodancho Supriyadi dan Muradi',lat:-8.1,lon:112.17,img:'peta-blitar',
+  s:'Supriyadi, komandan peleton (shodancho) PETA yang belum berusia 22 tahun, menyaksikan penderitaan petani yang dipaksa menyerahkan padi dan romusa yang bekerja hingga mati di pantai selatan. Prajurit PETA juga direndahkan tentara Jepang. Ia menyebut janji kemerdekaan Jepang omong kosong.',
+  k:[['September 1944–13 Februari 1945','Enam kali rapat rahasia bersama Muradi, Halir, dan Sunanto. Ajakan kepada daidan lain tidak berhasil.'],['Dini hari 14 Februari 1945','Rumah pelatih Jepang, gedung Kenpeitai, dan hotel Jepang ditembaki. Partohardjono mengibarkan Merah Putih, Sunanto merobek kata "akan" dari spanduk "Indonesia akan Merdeka". Pasukan bergerak ke Gunung Kelud dan hutan Lodoyo.'],['Penumpasan','Jepang mengerahkan PETA lain dan Resimen Katagiri. Kolonel Katagiri menjanjikan pengampunan kepada pasukan Muradi, lalu mengingkarinya.'],['Pengadilan','Mahkamah Militer Jepang di Jakarta menghukum mati dr. Ismangil, Muradi, Suparjono, Sunanto, Halir Mangkudidjaja, dan Sudarmo. Nasib Supriyadi tidak pernah diketahui.']]},
+ {id:'jangka',c:'militer',t:'Perlawanan Giyugun di Jangka Buaya',w:'November 1944',pl:'Jangka Buaya, Aceh',lead:'Tengku Abdul Hamid',lat:5.24,lon:96.78,
+  s:'Perwira Giyugun (tentara sukarela) ini bereaksi atas paksaan Letnan Nemoto yang menyuruh penduduk bekerja siang malam membuat jalan dan lubang perlindungan, serta menebang pohon kelapa dan pinang untuk barikade melawan pasukan payung Sekutu.',
+  k:[['Perlawanan','Tengku Abdul Hamid membawa dua peleton Giyugun ke gunung di atas Kampung Beuracan dan menuntut Nemoto dipindahkan.'],['Tindakan Jepang','Jepang mengepung asrama dan menyandera keluarga anggota yang pergi.'],['Akhir','Lewat perundingan, perlawanan dihentikan dan Nemoto diganti. Sumber lain menyebut perlawanan berhenti karena Jepang mengancam membunuh keluarga mereka.']]},
+ {id:'indramayu',c:'petani',t:'Perlawanan petani Indramayu',w:'April–Agustus 1944',pl:'Kaplongan, Karangampel, Sindang, Lohbener, dan Bugis, Indramayu',ph:'Indramayu',lead:'Haji Aksan dan Haji Madrais',lat:-6.33,lon:108.32,quota:true,
+  s:'Jepang memonopoli padi melalui Shokuryo Kanri Jimusyo. Petani wajib menjual padi sesuai kuota dengan harga pemerintah, lalu pada panen 1944 diwajibkan menyerahkan semua sisa padi kecuali untuk makan dan bibit. Kuota Indramayu jauh lebih berat daripada daerah tetangga.',
+  k:[['April 1944','Perlawanan pecah di Kaplongan, Karangampel, lalu meluas ke Sindang, Lohbener, dan Bugis. Petani bersenjata golok, batu, batu bata, dan bambu runcing menyerang pamong desa yang dianggap kaki tangan Jepang.'],['Siasat Jepang','Kyai Abas dari Buntet dijadikan penengah. Petani mengejeknya "Kyai Cap Nippon" dan "Kyai Kuintal".'],['Agustus 1944','Perlawanan ditumpas. Para pemimpinnya umumnya petani kaya pemilik 20 hingga 100 hektare sawah.']]},
+ {id:'unra',c:'petani',t:'Perlawanan petani Unra, Bone',w:'1944',pl:'Unra, Bone, Sulawesi Selatan',lead:'Haji Temmale',lat:-4.47,lon:120.28,
+  s:'Kepala Desa Sullewatang, Jaling, memerintahkan anak buahnya membongkar loteng rumah penduduk untuk mengambil padi. Tujuh penduduk menolak dan didukung warga lainnya.',
+  k:[['Pertengahan 1944','Haji Temmale mencegah penangkapan dan meminta bantuan Hadat Tujuh di Watampone, tetapi Arung Ponceng justru datang membawa polisi.'],['Bentrokan','Setelah Jaling menganiaya seorang penduduk, warga merebut kembali senjatanya dan menyerang Arung Ponceng beserta polisi.'],['Akhir','Pasukan Jepang menyerbu dan menangkapi penduduk. Haji Temmale, yang dituduh sebagai otak perlawanan, disiksa di penjara Watampone hingga wafat.']]},
+ {id:'kalbar',c:'rakyat',t:'Perlawanan rakyat Kalimantan Barat',w:'1943–1945',pl:'Pontianak hingga Meliau, Kalimantan Barat',lead:'Pang Suma',lat:-0.03,lon:109.34,img:'perlawanan-kalbar',
+  s:'Jepang tiba di Kalimantan Barat sejak 19 Desember 1941. Sekitar 80.000 romusa dikerahkan untuk perusahaan Nomura (pertambangan) dan Sumitomo (perkayuan). Rakyat yang tidak membungkuk kepada tentara Jepang dihukum fisik.',
+  k:[['Oktober 1943','Tokoh masyarakat mengadakan pertemuan rahasia di Gedung Merdeka Sepakat, Pontianak. Rencana bocor; Jepang menangkap dan membantai rakyat serta para tokoh.'],['Mei 1945','Suku Dayak bangkit di bawah Pang Suma. Perlawanan meluas ke pedalaman Kapuas, Barito, dan Mahakam.'],['Meliau','Pertempuran besar terjadi di Meliau. Pang Suma gugur dalam pertempuran ini.']]}
+];
+var ef='semua',kseen={};
+var quotaHTML='<div class="quota"><p class="lbl" style="margin:0">Kuota penyerahan padi (kuintal padi basah per hektare)</p>'+[['Indramayu',20,'±20'],['Majalengka',7,'4–7'],['Cirebon',2,'2']].map(function(r){return '<div class="qrow"><span>'+r[0]+'</span><div class="qbar"><i data-w="'+(r[1]/20*100)+'">'+r[2]+'</i></div></div>'}).join('')+'</div>';
+$('#evFilters').innerHTML=[['semua','Semua'],['agama','Kalangan agama'],['militer','Kalangan militer'],['petani','Kalangan petani'],['rakyat','Rakyat daerah']].map(function(f){return '<button class="chip'+(f[0]===ef?' on':'')+'" data-f="'+f[0]+'">'+f[1]+'</button>'}).join('');
+$('#evs').innerHTML=EV.map(function(e){var col=CAT[e.c][1];return '<article class="card ev reveal" id="ev-'+e.id+'" data-c="'+e.c+'"><div class="ph">'+(e.img?'<img src="assets/'+e.img+'.jpg" alt="'+esc(e.t)+'">':'<div class="noimg" style="background-color:'+col+';color:'+(e.c==='petani'?'#1c1915':'#fff')+'">'+esc(e.ph||e.pl.split(',')[0])+'<br>'+esc(e.w)+'</div>')+'<span class="badge" style="background:'+col+'">'+CAT[e.c][0]+'</span></div><div class="pad"><div class="meta"><span class="badge o">'+esc(e.w)+'</span><span class="badge o">'+esc(e.pl.split(',').slice(-1)[0].trim())+'</span></div><h3>'+esc(e.t)+'</h3><p class="lbl">Tokoh: '+esc(e.lead)+'</p><p style="margin:8px 0 0">'+esc(e.s)+'</p></div>'+(e.quota?quotaHTML:'')+'<div class="stepper" data-id="'+e.id+'"><button class="play" aria-expanded="false"><span>Putar kronologi ('+e.k.length+' langkah)</span><i>▶</i></button><div class="steps-box"></div></div></article>'}).join('');
+$$('#evFilters .chip').forEach(function(b){b.onclick=function(){ef=b.getAttribute('data-f');$$('#evFilters .chip').forEach(function(x){x.classList.toggle('on',x===b)});$$('.ev').forEach(function(a){a.classList.toggle('hide',ef!=='semua'&&a.getAttribute('data-c')!==ef)})}});
+function openStepper(st,si){
+ var e=EV.filter(function(x){return x.id===st.getAttribute('data-id')})[0],box=$('.steps-box',st);
+ st.classList.add('open');$('.play',st).setAttribute('aria-expanded','true');
+ box.innerHTML='<div class="dots">'+e.k.map(function(s,i){return '<i class="'+(i<=si?'on':'')+'"></i>'}).join('')+'</div><div class="stepc"><b>'+esc(e.k[si][0])+'</b>'+esc(e.k[si][1])+'</div><div class="stepnav"><button class="btn sm" data-s="'+(si-1)+'"'+(si===0?' disabled style="opacity:.4"':'')+'>← Sebelumnya</button><span class="lbl" style="align-self:center">'+(si+1)+' / '+e.k.length+'</span><button class="btn sm '+(si+1<e.k.length?'red':'')+'" data-s="'+(si+1<e.k.length?si+1:'x')+'">'+(si+1<e.k.length?'Berikutnya →':'Tutup')+'</button></div>';
+ $$('[data-s]',box).forEach(function(b){b.onclick=function(){var v=b.getAttribute('data-s');if(v==='x'){st.classList.remove('open');$('.play',st).setAttribute('aria-expanded','false');return}if(+v>=0)openStepper(st,+v)}});
+ kseen[e.id]=1;if(Object.keys(kseen).length>=4)award('krono');
+}
+$$('.stepper').forEach(function(st){$('.play',st).onclick=function(){if(st.classList.contains('open')){st.classList.remove('open');this.setAttribute('aria-expanded','false')}else openStepper(st,0)}});
+
+/* ================= PETA ================= */
+var MAPX=[
+ {id:'jakarta',c:'bawah',t:'Jejaring asrama pemuda',w:'1942–1945',pl:'Jakarta',lat:-6.2,lon:106.83,s:'Asrama Prapatan 10, Menteng Raya 31, Indonesia Merdeka (Kebon Sirih 80), dan Baperpi menjadi basis gerakan bawah tanah kaum muda terpelajar.',go:'#bawah-tanah'},
+ {id:'bayah',c:'bawah',t:'Tan Malaka di tambang Bayah',w:'Akhir 1943–1945',pl:'Bayah, Banten selatan',lat:-6.93,lon:106.25,img:'tan-malaka',s:'Bekerja sebagai kerani di tambang batu bara Sumitomo, Tan Malaka membangun jaringan bawah tanahnya sambil bepergian ke berbagai daerah di Jawa.',go:'#bawah-tanah'},
+ {id:'bandung',c:'koop',t:'Penolakan seikeirei',w:'1943',pl:'Bandung',lat:-6.91,lon:107.61,s:'Haji Abdul Karim Amrullah tetap duduk saat seikeirei dalam pertemuan 59 kiai se-Jawa, menandai batas kerja sama golongan Islam.',go:'#kooperatif'},
+ {id:'meliau',c:'rakyat',t:'Pertempuran Meliau',w:'1945',pl:'Meliau, Kalimantan Barat',lat:-0.2,lon:110.3,s:'Pertempuran besar antara pasukan Dayak pimpinan Pang Suma dan tentara Jepang. Pang Suma gugur di sini.',go:'#ev-kalbar'}
+];
+var PTS=EV.map(function(e){var o={};for(var k in e)o[k]=e[k];o.go='#ev-'+e.id;return o}).concat(MAPX);
+var TOUR=['jakarta','cotplieng','bandung','kalbar','bayah','sukamanah','indramayu','unra','jangka','blitar','meliau'];
+var prj=function(lon,lat){return [(lon-94)*20,(7-lat)*20]};
+var ZM=[['semua','Semua',[0,0,960,360]],['sumatra','Sumatra',[0,0,300,280]],['jawa','Jawa',[205,250,230,90]],['kalimantan','Kalimantan',[270,40,260,200]],['sulawesi','Sulawesi',[440,90,220,180]]];
+function regionOf(p){if(p.lon>118.5)return 4;if(p.lat<-5.5)return 2;if(p.lon<106.5)return 1;return 3}
+var ISL=[['Sumatra',101.2,-1.4],['Jawa',110.6,-9.1],['Kalimantan',114,1.2],['Sulawesi',123.8,-3.4],['Papua',138,-4.2],['Maluku',128.6,-2.6],['Nusa Tenggara',121,-10.2]];
+var vb=[0,0,960,360],off={},seenPts=store('sbi-peta')||{};
+var msvg=$('#mapSvg'),PETA=window.PETA||{id:'',nb:''};
+msvg.innerHTML='<path class="nbr" d="'+PETA.nb+'"/><path class="land" d="'+PETA.id+'"/><g id="isl">'+ISL.map(function(i){var p=prj(i[1],i[2]);return '<text class="isl" x="'+p[0]+'" y="'+p[1]+'" text-anchor="middle">'+i[0]+'</text>'}).join('')+'</g><g id="mks">'+PTS.map(function(p,i){var q=prj(p.lon,p.lat),col=CAT[p.c][1];return '<g class="mk'+(seenPts[p.id]?' seen':'')+'" data-i="'+i+'" data-c="'+p.c+'" tabindex="0" role="button" aria-label="'+esc(p.t)+', '+esc(p.pl)+'"><circle class="halo" cx="'+q[0]+'" cy="'+q[1]+'" fill="'+col+'"/><circle class="dot" cx="'+q[0]+'" cy="'+q[1]+'" fill="'+col+'" stroke="#fff"/><text class="mtxt" x="'+q[0]+'" y="'+q[1]+'" text-anchor="middle" style="display:none">'+esc(p.pl.split(',')[0])+'</text></g>'}).join('')+'</g>';
+function sizeMap(){
+ var s=vb[2]/960;msvg.setAttribute('viewBox',vb.join(' '));
+ $$('#mks .dot').forEach(function(c){c.setAttribute('r',9*s);c.setAttribute('stroke-width',2.4*s)});
+ $$('#mks .halo').forEach(function(c){c.setAttribute('r',15*s)});
+ $$('#mks .mtxt').forEach(function(t){t.setAttribute('font-size',15*s);t.setAttribute('dy',-14*s);t.style.strokeWidth=(3.5*s)+'px'});
+ $$('#isl text').forEach(function(t){t.setAttribute('font-size',15*s)});
+}
+var anim=0;
+function zoomTo(t){var from=vb.slice(),t0=Date.now(),D=RM?1:700;cancelAnimationFrame(anim);(function st(){var k=Math.min(1,(Date.now()-t0)/D),e=1-Math.pow(1-k,3);vb=from.map(function(v,i){return v+(t[i]-v)*e});sizeMap();if(k<1)anim=requestAnimationFrame(st)})()}
+function setZoomBtn(i){$$('#zoom [data-z]').forEach(function(x){x.classList.toggle('on',+x.getAttribute('data-z')===i)})}
+$('#zoom').innerHTML=ZM.map(function(z,i){return '<button data-z="'+i+'" class="'+(i?'':'on')+'">'+z[1]+'</button>'}).join('')+'<button class="tour" id="tourBtn">▶ Tur peristiwa</button>';
+$$('#zoom [data-z]').forEach(function(b){b.onclick=function(){stopTour();var i=+b.getAttribute('data-z');setZoomBtn(i);zoomTo(ZM[i][2])}});
+var used=[];PTS.forEach(function(p){if(used.indexOf(p.c)<0)used.push(p.c)});
+$('#legend').innerHTML=used.map(function(c){return '<button data-c="'+c+'" aria-pressed="true"><i style="background:'+CAT[c][1]+'"></i>'+CAT[c][0]+'</button>'}).join('');
+$$('#legend button').forEach(function(b){b.onclick=function(){var c=b.getAttribute('data-c');off[c]=!off[c];b.classList.toggle('off',!!off[c]);b.setAttribute('aria-pressed',!off[c]);$$('#mks .mk').forEach(function(g){g.classList.toggle('dim',!!off[g.getAttribute('data-c')])})}});
+function panel(i){
+ var P=$('#mpanel');
+ if(i==null){var n=Object.keys(seenPts).length;P.innerHTML='<p class="lbl">Panel peristiwa</p><h3>Pilih titik pada peta</h3><p style="color:var(--mute)">Ada '+PTS.length+' lokasi, dari Cot Plieng di Aceh hingga Unra di Bone. Warna titik menunjukkan jenis strategi atau pelaku perlawanan.</p><p class="lbl">Sudah dikunjungi</p><div class="qbar" style="margin-bottom:6px"><i style="width:'+(n/PTS.length*100)+'%">'+n+'</i></div><p style="font-size:14px;color:var(--mute)">'+n+' dari '+PTS.length+' titik</p><button class="btn gold" id="tourBtn2" style="margin-top:auto;align-self:flex-start">▶ Mulai tur peristiwa</button>';$('#tourBtn2').onclick=startTour;return}
+ var p=PTS[i];
+ P.innerHTML=(p.img?'<img src="assets/'+p.img+'.jpg" alt="'+esc(p.t)+'">':'')+'<div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px"><span class="badge" style="background:'+CAT[p.c][1]+'">'+CAT[p.c][0]+'</span><span class="badge o">'+esc(p.w)+'</span></div><h3>'+esc(p.t)+'</h3><p class="lbl">'+esc(p.pl)+(p.lead?' · '+esc(p.lead):'')+'</p><p style="margin-top:8px">'+esc(p.s)+'</p><a class="btn" href="'+p.go+'">Baca di materi →</a>';
+ $('a.btn',P).onclick=function(){stopTour();var st=document.querySelector(p.go+' .stepper');if(st&&!st.classList.contains('open'))openStepper(st,0)};
+}
+function pick(i){
+ $$('#mks .mk').forEach(function(g){var on=+g.getAttribute('data-i')===i;g.classList.toggle('on',on);$('.mtxt',g).style.display=on?'':'none'});
+ var g=$('#mks .mk[data-i="'+i+'"]');if(g){g.parentNode.appendChild(g);g.classList.add('seen')}
+ seenPts[PTS[i].id]=1;store('sbi-peta',seenPts);
+ if(Object.keys(seenPts).length>=5)award('peta');
+ panel(i);
+}
+$$('#mks .mk').forEach(function(g){var f=function(){stopTour();pick(+g.getAttribute('data-i'))};g.addEventListener('click',f);g.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();f()}})});
+var tI=-1,tTimer=0,tPaused=false;
+function idxOf(id){for(var i=0;i<PTS.length;i++)if(PTS[i].id===id)return i;return -1}
+function tourGo(n){
+ tI=(n+TOUR.length)%TOUR.length;var i=idxOf(TOUR[tI]),p=PTS[i],r=regionOf(p);
+ setZoomBtn(r);zoomTo(ZM[r][2]);pick(i);
+ $('#tProg').style.width=((tI+1)/TOUR.length*100)+'%';$('#tCount').textContent=(tI+1)+'/'+TOUR.length;
+ clearTimeout(tTimer);if(!tPaused){tTimer=setTimeout(function(){if(tI+1<TOUR.length)tourGo(tI+1);else{stopTour();setZoomBtn(0);zoomTo(ZM[0][2])}},5200)}
+}
+function startTour(){tPaused=false;$('#tPause').textContent='Jeda';$('#tourbar').classList.add('show');$('#tourBtn').textContent='■ Hentikan tur';tourGo(0)}
+function stopTour(){clearTimeout(tTimer);if(tI<0)return;tI=-1;$('#tourbar').classList.remove('show');$('#tourBtn').textContent='▶ Tur peristiwa'}
+$('#tourBtn').onclick=function(){if(tI>=0)stopTour();else startTour()};
+$('#tPause').onclick=function(){tPaused=!tPaused;this.textContent=tPaused?'Lanjut':'Jeda';if(tPaused)clearTimeout(tTimer);else tourGo(tI)};
+$('#tNext').onclick=function(){tourGo(tI+1)};$('#tPrev').onclick=function(){tourGo(tI-1)};
+sizeMap();panel(null);
+
+/* ================= PILAH STRATEGI ================= */
+var GC=[['Memimpin Putera bersama Soekarno dan Hatta','k'],['Menyadap siaran radio Sekutu','n'],['Mendirikan Gerakan 3A','k'],['Menyerang markas Jepang di Blitar','n'],['Bekerja sama melalui MIAI','k'],['Rapat gelap di Asrama Prapatan 10','n'],['Berpidato lewat Jawa Hokokai','k'],['Petani Indramayu menolak menyerahkan padi','n'],['Memimpin Suishintai (Barisan Pelopor)','k'],['Santri Sukamanah mengangkat senjata','n']];
+var gErr=0,gLeft=0,gSel=null;
+function gameInit(){
+ gErr=0;gSel=null;var cards=shuffle(GC.map(function(c,i){return i}));gLeft=cards.length;
+ $$('.bin ul').forEach(function(u){u.innerHTML=''});
+ $('#pool').innerHTML=cards.map(function(i){return '<button class="gcard" data-i="'+i+'">'+esc(GC[i][0])+'</button>'}).join('');
+ gStat();bindCards();
+}
+function gStat(){$('#gLeft').textContent='Sisa kartu: '+gLeft;$('#gErr').textContent='Salah: '+gErr}
+function tryDrop(card,b){
+ var i=+card.getAttribute('data-i'),bin=$('.bin[data-b="'+b+'"]');
+ if(GC[i][1]===b){
+  $('ul',bin).insertAdjacentHTML('beforeend','<li>'+esc(GC[i][0])+'</li>');card.parentNode.removeChild(card);gLeft--;gSel=null;gStat();
+  if(gLeft===0){$('#pool').innerHTML='<div class="gdone"><p class="lbl">Selesai!</p><b>'+(gErr===0?'Sempurna':Math.max(0,100-gErr*10)+' poin')+'</b><p style="margin:8px auto 0">'+(gErr===0?'Semua kartu terpilah tanpa salah.':'Kamu salah '+gErr+' kali. Coba lagi untuk hasil sempurna.')+'</p></div>';award('pilah');if(gErr===0)confetti(120)}
+ }else{
+  gErr++;gStat();bin.classList.remove('bad');void bin.offsetWidth;bin.classList.add('bad');card.classList.remove('bad');void card.offsetWidth;card.classList.add('bad');
+  toast('<span class="md" style="background:#b8111d;color:#fff">!</span><span><b>Belum tepat</b><br><small>'+esc(GC[i][0])+' bukan termasuk '+(b==='k'?'kooperatif':'nonkooperatif')+'.</small></span>');
+ }
+}
+function bindCards(){
+ $$('#pool .gcard').forEach(function(card){
+  var sx=0,sy=0,dragging=false,ghost=null,pid=null;
+  card.addEventListener('pointerdown',function(e){if(e.button>0)return;sx=e.clientX;sy=e.clientY;dragging=false;pid=e.pointerId;try{card.setPointerCapture(pid)}catch(x){}});
+  card.addEventListener('pointermove',function(e){
+   if(pid===null)return;
+   if(!dragging&&Math.abs(e.clientX-sx)+Math.abs(e.clientY-sy)>8){dragging=true;var r=card.getBoundingClientRect();ghost=card.cloneNode(true);ghost.classList.add('drag');ghost.style.width=r.width+'px';ghost.style.left=r.left+'px';ghost.style.top=r.top+'px';document.body.appendChild(ghost);card.style.opacity='.3';ghost._ox=e.clientX-r.left;ghost._oy=e.clientY-r.top}
+   if(dragging){ghost.style.left=(e.clientX-ghost._ox)+'px';ghost.style.top=(e.clientY-ghost._oy)+'px';var el=document.elementFromPoint(e.clientX,e.clientY),bn=el&&el.closest('.bin');$$('.bin').forEach(function(x){x.classList.toggle('hot',x===bn)})}
+  });
+  function end(e){
+   if(pid===null)return;pid=null;
+   if(dragging){var el=document.elementFromPoint(e.clientX,e.clientY),bn=el&&el.closest('.bin');if(ghost&&ghost.parentNode)ghost.parentNode.removeChild(ghost);card.style.opacity='';$$('.bin').forEach(function(x){x.classList.remove('hot')});if(bn)tryDrop(card,bn.getAttribute('data-b'))}
+   else{$$('#pool .gcard').forEach(function(x){x.classList.toggle('sel',x===card&&!x.classList.contains('sel'))});gSel=card.classList.contains('sel')?card:null}
+   dragging=false;
+  }
+  card.addEventListener('pointerup',end);
+  card.addEventListener('pointercancel',function(){pid=null;dragging=false;if(ghost&&ghost.parentNode)ghost.parentNode.removeChild(ghost);card.style.opacity=''});
+  card.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();$$('#pool .gcard').forEach(function(x){x.classList.toggle('sel',x===card&&!x.classList.contains('sel'))});gSel=card.classList.contains('sel')?card:null}});
+ });
+}
+$$('.bin .drop').forEach(function(b){b.onclick=function(){if(gSel)tryDrop(gSel,b.getAttribute('data-b'));else toast('<span class="md">i</span><span>Pilih dulu sebuah kartu, lalu ketuk kotaknya.</span>')}});
+$('#gReset').onclick=gameInit;
+gameInit();
+
+/* ================= LINIMASA ================= */
+var TL=[
+ ['8 Mar 1942',1942,'umum','Belanda menyerah di Kalijati. Jepang mulai berkuasa di Indonesia.'],
+ ['Apr 1942',1942,'koop','Gerakan 3A dibentuk dan melibatkan golongan moderat.'],
+ ['Jul 1942',1942,'bawah','Tan Malaka tiba di Jakarta setelah diselundupkan dari Singapura lewat Medan.','jakarta'],
+ ['Nov 1942',1942,'agama','Perlawanan Teungku Abdul Jalil di Cot Plieng, Aceh.','cotplieng'],
+ ['Jan 1943',1943,'bawah','Kempeitai membongkar jaringan Amir Sjarifuddin.'],
+ ['1943',1943,'koop','Putera dibentuk dan dipimpin tokoh nasionalis. Haji Abdul Karim Amrullah menolak seikeirei di Bandung.','bandung'],
+ ['Okt 1943',1943,'rakyat','Pertemuan rahasia di Gedung Merdeka Sepakat, Pontianak, bocor ke Jepang.','kalbar'],
+ ['Akhir 1943',1943,'bawah','Tan Malaka menjadi kerani di tambang batu bara Bayah.','bayah'],
+ ['Feb 1944',1944,'bawah','Amir Sjarifuddin divonis mati, lalu diringankan atas permintaan Soekarno–Hatta.'],
+ ['25 Feb 1944',1944,'agama','Perlawanan santri Sukamanah pimpinan K.H. Zaenal Mustafa.','sukamanah'],
+ ['Apr–Agu 1944',1944,'petani','Perlawanan petani Indramayu menolak penyerahan padi.','indramayu'],
+ ['1944',1944,'petani','Perlawanan petani Unra, Bone, pimpinan Haji Temmale.','unra'],
+ ['Sep 1944',1944,'umum','Perdana Menteri Koiso menjanjikan kemerdekaan "di kemudian hari".'],
+ ['Okt 1944',1944,'bawah','Asrama Indonesia Merdeka didirikan dengan bantuan Laksamana Maeda.','jakarta'],
+ ['Nov 1944',1944,'militer','Perlawanan Giyugun di Jangka Buaya, Aceh.','jangka'],
+ ['14 Feb 1945',1945,'militer','Perlawanan PETA Blitar pimpinan Supriyadi.','blitar'],
+ ['Mei 1945',1945,'rakyat','Perlawanan suku Dayak pimpinan Pang Suma di Kalimantan Barat.','meliau'],
+ ['17 Agu 1945',1945,'umum','Proklamasi Kemerdekaan. Kedua jalan bertemu di satu tujuan.']
+];
+$('#tlbar').innerHTML=['Semua',1942,1943,1944,1945].map(function(y,i){return '<button data-y="'+y+'" class="'+(i?'':'on')+'">'+y+'</button>'}).join('');
+$('#tl').innerHTML=TL.map(function(t){return '<article data-y="'+t[1]+'" style="--c:'+CAT[t[2]][1]+'"><span class="badge" style="background:'+CAT[t[2]][1]+'">'+CAT[t[2]][0]+'</span><time>'+t[0]+'</time><p>'+esc(t[3])+'</p>'+(t[4]?'<button class="go" data-m="'+t[4]+'">Lihat di peta →</button>':'')+'</article>'}).join('');
+$$('#tlbar button').forEach(function(b){b.onclick=function(){var y=b.getAttribute('data-y');$$('#tlbar button').forEach(function(x){x.classList.toggle('on',x===b)});$$('#tl article').forEach(function(a){a.classList.toggle('hide',y!=='Semua'&&a.getAttribute('data-y')!==y)});$('#tl').scrollLeft=0}});
+$$('#tl .go').forEach(function(b){b.onclick=function(){var i=idxOf(b.getAttribute('data-m')),p=PTS[i],r=regionOf(p);document.getElementById('peta').scrollIntoView({behavior:RM?'auto':'smooth'});setTimeout(function(){stopTour();setZoomBtn(r);zoomTo(ZM[r][2]);pick(i)},500)}});
+var tl=$('#tl');function tlStep(d){var a=$$('#tl article:not(.hide)')[0];if(!a)return;tl.scrollBy({left:d*(a.getBoundingClientRect().width+16),behavior:'smooth'})}
+$('#tlPrev').onclick=function(){tlStep(-1)};$('#tlNext').onclick=function(){tlStep(1)};
+tl.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){e.preventDefault();tlStep(1)}if(e.key==='ArrowLeft'){e.preventDefault();tlStep(-1)}});
+
+/* ================= PERBANDINGAN ================= */
+var VS=[['Sikap','Bekerja sama dengan Pemerintah Pendudukan Jepang','Menolak bekerja sama dan melawan'],['Pelaku','Golongan moderat, nasionalis, dan Islam','Tokoh kiri dan sosialis, pemuda, ulama, prajurit PETA dan Giyugun, petani, rakyat daerah'],['Cara','Memimpin organisasi bentukan Jepang dari dalam','Bawah tanah (jejaring, propaganda, sabotase, sadap radio) dan perlawanan bersenjata'],['Wadah','Gerakan 3A, Putera, Jawa Hokokai, Suishintai, MIAI','Asrama pemuda, jaringan rahasia, pesantren, daidan PETA, desa'],['Kelebihan','Menghindari pertumpahan darah, menjangkau rakyat luas secara resmi','Tegas menolak penindasan, membangun semangat juang dan jaringan menuju Proklamasi'],['Risiko','Dicap kolaborator, harus mengikuti sebagian kebijakan Jepang','Ditangkap, disiksa, dan dihukum mati; korban jiwa besar'],['Sumbangan','Nasionalisme tertanam lewat organisasi resmi; tokohnya memimpin persiapan kemerdekaan','Kaum muda yang siap mendorong Proklamasi dan perlawanan terbuka sesudahnya']];
+$('#vsw').innerHTML='<div class="vrow h"><div>Aspek</div><div>Kooperatif</div><div>Nonkooperatif</div></div>'+VS.map(function(r){return '<div class="vrow reveal"><div>'+r[0]+'</div><div class="k2">'+esc(r[1])+'</div><div class="n2">'+esc(r[2])+'</div></div>'}).join('');
+
+/* ================= KUIS ================= */
+var Q=[
+ ['Organisasi bentukan Jepang yang didirikan golongan moderat adalah…',['Gerakan 3A','Putera','Jawa Hokokai','Suishintai'],0,'Golongan moderat seperti Mr. Sjamsuddin dan K. Sutan Pamuntjak mendirikan Gerakan 3A.'],
+ ['Wadah kerja sama antara Pemerintah Pendudukan Jepang dan golongan Islam adalah…',['MIAI','Gerindo','PNI Baru','Pari'],0,'Kerja sama dengan golongan Islam dilakukan melalui MIAI (Majelis Islam A\'la Indonesia).'],
+ ['Alasan golongan kooperatif bersedia bekerja sama dengan Jepang adalah…',['Menghindari pertumpahan darah dan memanfaatkan organisasi Jepang untuk bangsa','Mendukung sepenuhnya kemenangan Jepang','Mendapat jabatan dan kekayaan','Menolak pengaruh Sekutu di Asia'],0,'Dua alasan utama: melindungi rakyat dari kekejaman Jepang dan memanfaatkan organisasi bentukan Jepang untuk kepentingan bangsa.'],
+ ['Rencana Jepang memanfaatkan tokoh bangsa justru berbalik karena…',['Para tokoh memakai organisasi Jepang untuk menanamkan nasionalisme','Rakyat menolak semua organisasi Jepang','Sekutu membubarkan organisasi tersebut','Jepang kekurangan dana'],0,'Para tokoh memanfaatkan organisasi bentukan Jepang untuk menanamkan nasionalisme dan melanjutkan perjuangan kemerdekaan.'],
+ ['Tokoh bawah tanah yang bekerja sebagai kerani di tambang Bayah dengan nama samaran Ilyas Hussein adalah…',['Tan Malaka','Sutan Sjahrir','Wikana','Chaerul Saleh'],0,'Tan Malaka bekerja di tambang batu bara Sumitomo di Bayah dan memakai nama samaran Ilyas Hussein.'],
+ ['Amir Sjarifuddin lolos dari hukuman mati Jepang karena…',['Permintaan Soekarno dan Hatta kepada penguasa Jepang','Melarikan diri dari penjara','Dibela pengacara Belanda','Jepang kalah perang lebih dulu'],0,'Berkat permintaan Soekarno dan Hatta, hukuman matinya diringankan menjadi penjara seumur hidup.'],
+ ['Ciri gerakan bawah tanah Sutan Sjahrir adalah…',['Bercorak intelektual dan berbasis asrama pemuda terpelajar','Mengandalkan pasukan gerilya di hutan','Berbasis pesantren di desa','Dikendalikan dari luar negeri'],0,'Gerakan Sjahrir berorientasi intelektual: pertukaran informasi, rapat gelap, dan perkiraan rencana Sekutu, berbasis asrama pelajar.'],
+ ['Asrama yang didirikan dengan bantuan Laksamana Tadashi Maeda adalah…',['Asrama Indonesia Merdeka','Asrama Prapatan 10','Asrama Menteng Raya 31','Asrama Baperpi'],0,'Asrama Indonesia Merdeka di Kebon Sirih 80 didirikan sekitar Oktober 1944 atas bantuan Maeda dari Angkatan Laut Jepang.'],
+ ['Penghormatan dengan membungkuk ke arah Istana Kaisar Jepang yang ditolak umat Islam disebut…',['Seikeirei','Romusa','Kinrohoshi','Tonarigumi'],0,'Seikeirei dianggap menyerupai rukuk sehingga bertentangan dengan tauhid.'],
+ ['Perlawanan santri di Sukamanah, Singaparna, dipimpin oleh…',['K.H. Zaenal Mustafa','Teungku Abdul Jalil','K.H. Mas Mansur','Haji Temmale'],0,'K.H. Zaenal Mustafa memimpin perlawanan Sukamanah pada Februari 1944.'],
+ ['Kolonel Katagiri menjanjikan pengampunan lalu mengingkarinya dalam perlawanan…',['PETA di Blitar','Rakyat di Cot Plieng','Petani di Indramayu','Giyugun di Jangka Buaya'],0,'Dalam perlawanan PETA Blitar, Katagiri menjanjikan pengampunan kepada pasukan Muradi, tetapi janji itu diingkari.'],
+ ['Pang Suma memimpin perlawanan suku Dayak dan gugur dalam pertempuran di…',['Meliau','Pontianak','Mandor','Singkawang'],0,'Pertempuran besar antara pasukan Pang Suma dan Jepang terjadi di Meliau, tempat Pang Suma gugur.']
+];
+var order=[],qi=0,score=0,streak=0,best=0;
+function startQuiz(){order=shuffle(Q.map(function(q,i){return i}));qi=0;score=0;streak=0;best=0;showQ()}
+function showQ(){
+ $('#qbar').style.width=(qi/Q.length*100)+'%';$('#streak').textContent='🔥 '+streak;
+ if(qi>=Q.length){
+  $('#qcount').textContent='Selesai';
+  var pct=Math.round(score/Q.length*100),msg=pct>=85?'Luar biasa! Kamu menguasai materi ini.':pct>=70?'Bagus! Tinggal sedikit lagi.':'Baca lagi bagian yang masih keliru, lalu coba sekali lagi.';
+  $('#qcard').innerHTML='<div class="score"><p class="lbl">Nilaimu</p><div class="big">'+pct+'</div><p>'+score+' dari '+Q.length+' benar · rentetan terbaik '+best+' soal. '+msg+'</p><button class="btn red" id="again">Ulangi kuis</button></div>';
+  $('#again').onclick=startQuiz;award('kuis');if(pct>=70)confetti(150);return}
+ var q=Q[order[qi]],opts=shuffle(q[1].map(function(t,i){return {t:t,ok:i===q[2]}}));
+ $('#qcount').textContent='Soal '+(qi+1)+' / '+Q.length;
+ $('#qcard').innerHTML='<h3>'+esc(q[0])+'</h3><div class="opts">'+opts.map(function(o,i){return '<button class="opt" data-ok="'+o.ok+'"><b>'+'ABCD'[i]+'</b>'+esc(o.t)+'</button>'}).join('')+'</div><div class="fb" id="fb"></div>';
+ $$('#qcard .opt').forEach(function(b){b.onclick=function(){
+  var ok=b.getAttribute('data-ok')==='true';if(ok){score++;streak++;best=Math.max(best,streak)}else streak=0;
+  $('#streak').textContent='🔥 '+streak;
+  $$('#qcard .opt').forEach(function(x){x.disabled=true;if(x.getAttribute('data-ok')==='true')x.classList.add('ok')});
+  if(!ok)b.classList.add('no');
+  var fb=$('#fb');fb.className='fb show';fb.innerHTML='<b>'+(ok?(streak>=3?'Tepat! Rentetan '+streak+' soal!':'Tepat!'):'Belum tepat.')+'</b> '+esc(q[3])+'<div style="margin-top:12px"><button class="btn red" id="nextQ">'+(qi+1<Q.length?'Soal berikutnya':'Lihat nilai')+'</button></div>';
+  $('#nextQ').onclick=function(){qi++;showQ()};try{$('#nextQ').focus({preventScroll:true})}catch(e){}
+ }});
+}
+startQuiz();
+
+$$('table.cmp').forEach(function(t){var h=[].map.call(t.rows[0].cells,function(c){return c.textContent});[].forEach.call(t.tBodies[0].rows,function(r){[].forEach.call(r.cells,function(c,i){c.setAttribute('data-l',h[i])})})});
+/* ================= NAV, REVEAL, COUNTERS ================= */
+var navLinks=$$('#links a'),secs=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'))}),last=-1;
+function onScroll(){
+ var h=document.documentElement,max=h.scrollHeight-h.clientHeight,y=window.pageYOffset||h.scrollTop;
+ $('#bar').style.width=(max>0?y/max*100:0)+'%';
+ var cur=0;secs.forEach(function(s,i){if(s&&s.getBoundingClientRect().top<120)cur=i});
+ if(cur!==last){last=cur;navLinks.forEach(function(a,i){a.classList.toggle('on',i===cur)});var a=navLinks[cur],L=$('#links');if(a&&L)L.scrollLeft=a.offsetLeft-L.clientWidth/2+a.clientWidth/2}
+}
+window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+function countUp(el){var to=+el.getAttribute('data-count'),t0=Date.now(),D=RM?1:1400;(function st(){var k=Math.min(1,(Date.now()-t0)/D),v=Math.round(to*(1-Math.pow(1-k,3)));el.textContent=v.toLocaleString('id-ID');if(k<1)requestAnimationFrame(st)})()}
+function showEl(el){el.classList.add('in');$$('[data-count]',el).forEach(countUp);$$('.qbar i[data-w]',el).forEach(function(i){i.style.width=i.getAttribute('data-w')+'%'})}
+if('IntersectionObserver' in window){
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){showEl(e.target);io.unobserve(e.target)}})},{threshold:.12});
+ $$('.reveal').forEach(function(el){io.observe(el)});
+}else $$('.reveal').forEach(showEl);
+setTimeout(function(){$$('.reveal:not(.in)').forEach(function(el){if(el.getBoundingClientRect().top<innerHeight)showEl(el)})},400);
+})();
+</script>
+</body>
+</html>
